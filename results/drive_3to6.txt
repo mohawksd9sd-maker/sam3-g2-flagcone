@@ -1,0 +1,8 @@
+=== k=3 start Fri Dec 11 06:36:40 CST 2026
+=== k=3 done Fri Dec 11 06:36:50 CST 2026 0ebb0c2 ALL PASS
+=== k=4 start Fri Dec 11 06:36:50 CST 2026
+=== k=4 done Fri Dec 11 06:37:18 CST 2026 e62d6ca ALL PASS
+=== k=5 start Fri Dec 11 06:37:18 CST 2026
+=== k=5 done Fri Dec 11 06:38:30 CST 2026 48df31a ALL PASS
+=== k=6 start Fri Dec 11 06:38:30 CST 2026
+=== k=6 done Fri Dec 11 06:42:21 CST 2026 c6a0d02 ALL PASS

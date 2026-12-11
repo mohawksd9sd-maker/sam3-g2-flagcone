@@ -1,0 +1,50 @@
+{
+ "scope": "validated interval-arithmetic bound for the computed gauge matrices (not a proof for the exact operator)",
+ "results": [
+  {
+   "k": 7,
+   "sector": "(8,8)",
+   "size": 57,
+   "float_sigma_min": 2.0650948932857673,
+   "float_sigma_max": 229.0754516179791,
+   "float_rel_sigma_min": 0.009014911369593858,
+   "quadratic_fit_residual": 2.8519190276939474e-14,
+   "prec_bits": 200,
+   "ball_inverse_ok": true,
+   "inv_fro_upper": 1.5938012560371806,
+   "certified_sigma_min_lower": 0.6274308018092513,
+   "G_fro_upper": 699.4498562859034,
+   "seconds": 3.7
+  },
+  {
+   "k": 8,
+   "sector": "(9,9)",
+   "size": 64,
+   "float_sigma_min": 0.9221413882751383,
+   "float_sigma_max": 284.2858089977838,
+   "float_rel_sigma_min": 0.003243712345424625,
+   "quadratic_fit_residual": 4.9694152607598944e-14,
+   "prec_bits": 200,
+   "ball_inverse_ok": true,
+   "inv_fro_upper": 3.4509098577665593,
+   "certified_sigma_min_lower": 0.28977865004193515,
+   "G_fro_upper": 917.4006789181104,
+   "seconds": 7.8
+  },
+  {
+   "k": 8,
+   "sector": "(10,10)",
+   "size": 71,
+   "float_sigma_min": 0.9895460550256593,
+   "float_sigma_max": 315.94315580480185,
+   "float_rel_sigma_min": 0.003132038269684903,
+   "quadratic_fit_residual": 9.208309331918286e-14,
+   "prec_bits": 200,
+   "ball_inverse_ok": true,
+   "inv_fro_upper": 3.3655691450448475,
+   "certified_sigma_min_lower": 0.2971265651969467,
+   "G_fro_upper": 1073.9992143027325,
+   "seconds": 17.2
+  }
+ ]
+}

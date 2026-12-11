@@ -1,0 +1,10 @@
+=== k=7 start Fri Dec 11 06:58:36 CST 2026
+=== k=7 done Fri Dec 11 07:14:20 CST 2026 d14fe44 ALL PASS
+=== k=8 start Fri Dec 11 07:14:20 CST 2026
+checks/drive_k.sh: line 4: 898498 Killed                  timeout ${KTIMEOUT:-2400} .venv/bin/python checks/kcheck.py $k > results/log_k$k.txt 2>&1
+k=8 FAILED or TIMED OUT Fri Dec 11 07:35:17 CST 2026
+k=8 sector (11,11) dim 1728: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 108 exact True sep 93.03841292806175 | pencil ker 78 vs [78, 78] | famc rank 78/78 rankY 306 vs [306, 306] | gauge 78 minsv 0.0820425009180711 dist 2.115562546418836 [224s]
+k=8 sector (12,12) dim 2197: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 118 exact True sep 189.04560498128438 | pencil ker 85 vs [85, 85] | famc rank 85/85 rankY 334 vs [334, 334] | gauge 85 minsv 0.1731712841085703 dist 4.111966519806593 [324s]
+k=8 sector (13,13) dim 2744: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 128 exact True sep 293.0517719824658 | pencil ker 92 vs [92, 92] | famc rank 92/92 rankY 362 vs [362, 362] | gauge 92 minsv 0.25201182830609786 dist 6.108883019216101 [493s]
+k=8 sector (14,14) dim 3375: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 138 exact True sep 405.057118370203 | pencil ker 99 vs [99, 99] | famc rank 99/99 rankY 390 vs [390, 390] | gauge 99 minsv 0.3154251108095332 dist 8.106209825344052 [746s]
+k=8 sector (15,15) dim 4096: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 148 exact True sep 525.0617976351407 | pencil ker 106 vs [106, 106] | famc rank 106/106 rankY 418 vs [418, 418] | gauge 106 minsv 0.36580411577854866 dist 10.103870192872087 [1173s]

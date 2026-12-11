@@ -1,0 +1,7 @@
+k=2 sector (0,0) dim 1: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 3 exact True sep 49.49528315879617 | pencil ker 1 vs [1, 1] | famc rank 1/1 rankY 4 vs [4, 4] | gauge 1 minsv 1.0 dist 4.357816691600546 [0s]
+k=2 sector (1,1) dim 8: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 8 exact True sep 33.951279413478595 | pencil ker 8 vs [8, 8] | famc rank 8/8 rankY 26 vs [26, 26] | gauge 8 minsv 0.5267063315834296 dist 2.5858148189417793 [0s]
+k=2 sector (2,2) dim 27: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 18 exact True sep 10.125966281943128 | pencil ker 15 vs [15, 15] | famc rank 15/15 rankY 54 vs [54, 54] | gauge 15 minsv 0.14199760804835845 dist 0.6731582531740603 [0s]
+k=2 sector (3,3) dim 64: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 28 exact True sep 1.4952831587961484 | pencil ker 22 vs [22, 22] | famc rank 22/22 rankY 82 vs [82, 82] | gauge 22 minsv 0.06608464817426599 dist 0.28159360644927833 [1s]
+k=2 sector (4,4) dim 125: pass {'nonresonance': True, 'family_c': True, 'gauge': True} | P: deg 38 exact True sep 21.280968425047035 | pencil ker 29 vs [29, 29] | famc rank 29/29 rankY 110 vs [110, 110] | gauge 29 minsv 0.15181882573034666 dist 1.2540575164777925 [1s]
+control k=1 (known main mode in (2,2)): {'pencil_kernel_at_lambda1': 18, 'pencil_kernel_generic': 15, 'mu32_is_link_eigenvalue': True, 'detects_known_mode': True}
+ALL PASS

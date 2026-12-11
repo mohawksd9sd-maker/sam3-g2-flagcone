@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "SAM-3: G₂ Flag-Cone Deformations"
+authors:
+  - family-names: Dykes
+    given-names: Shawn Lee
+type: software
+date-released: 2026-12-11
+version: "1.0.0"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: >-
+  We identify a U(2)-invariant, non-cohomogeneity-one deformation mode of the
+  flag cone C(SU(3)/T²) with indicial root (−7+√129)/2. Its formal power
+  series at the tip of the G₂ cone over the homogeneous nearly Kähler flag
+  manifold is computed directly through order 5. Non-resonance is proven at
+  every order k ≥ 2, using an exactly proven operator identity and cited
+  cone theory of Karigiannis and Lotay; the two remaining finite checks pass
+  numerically through order 8, so the formal series is unobstructed through
+  order 8 within the framework tested. No complete G₂ metric is constructed.
+keywords:
+  - G2 manifolds
+  - nearly Kähler
+  - conical singularities
+  - deformation theory
+  - flag manifold
