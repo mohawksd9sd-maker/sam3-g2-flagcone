@@ -7,14 +7,29 @@
       "name": "Dykes, Shawn Lee"
     }
   ],
-  "description": "<p>We identify a U(2)-invariant, non-cohomogeneity-one deformation mode of the flag cone C(SU(3)/T²) with indicial root (−7+√129)/2. Its formal power series at the tip of the cone is computed directly through order 5, and the formal series is unobstructed through order 8 within the framework tested.</p><p>The G₂ cone over the homogeneous nearly Kähler flag manifold SU(3)/T² is studied by formal power series at its tip. A general framework reduces each higher order k to three finite checks. Check 1 (non-resonance) is proven for every k ≥ 2: the link spectrum is derived in closed form in every SU(3) sector, using the operator identity (S+2)² = Cas + 4 − dd* − J dd* J⁻¹ on 1-forms, which is proven exactly by a symbolic normal-ordering computation, together with cited cone-theory steps of Karigiannis and Lotay. Checks 2 and 3 (full rank of the G₂ rows, and invertibility of the gauge operator) pass numerically for k ≤ 8; the tightest gauge sectors (k = 7, sector (8,8); k = 8, sectors (9,9) and (10,10)) were additionally numerically checked with a validated interval-arithmetic bound on the computed operator (smallest singular value at least 0.627, 0.289 and 0.297).</p><p>The repository contains the notes, the code and the tests: the linearised problem and its mode list, the symmetry selection of the mode, a reproduction of the rate-0 nearly Kähler deformation theory, the order-by-order expansion through order 5, the finite-check framework, the checks for orders 2 to 8, the closed-form link spectra and the proof of the identity, a comparison with known cohomogeneity-one families, and a companion computation on the cone over CP³. All results concern a formal expansion at the tip; convergence is not addressed and no complete G₂ metric is constructed.</p>",
+  "description": "<p>We identify a U(2)-invariant, non-cohomogeneity-one deformation mode of the flag cone C(SU(3)/T²) with indicial root (−7+√129)/2. Its formal power series at the tip of the cone is computed directly through order 5, and the formal series is unobstructed through order 8 within the framework tested.</p><p>The G₂ cone over the homogeneous nearly Kähler flag manifold SU(3)/T² is studied by formal power series at its tip. A general framework reduces each higher order k to three finite checks. Check 1 (non-resonance) is proven for every k ≥ 2: the link spectrum is derived in closed form in every SU(3) sector, using the operator identity (S+2)² = Cas + 4 − dd* − J dd* J⁻¹ on 1-forms, which is proven exactly by a symbolic normal-ordering computation, together with cited cone-theory steps of Karigiannis and Lotay. Checks 2 and 3 (full rank of the G₂ rows, and invertibility of the gauge operator) pass numerically for k ≤ 8; the tightest gauge sectors (k = 7, sector (8,8); k = 8, sectors (9,9) and (10,10)) were additionally numerically checked with a validated interval-arithmetic bound on the computed operator (smallest singular value at least 0.627, 0.289 and 0.297).</p><p>Version 1.1.0 adds a self-contained exposition of the geometric motivation, significance, and detailed methodology (doc 00) and connects the formal expansion to the SAM-3 convergence programme (doc 13): the Phase 3 flag-cone small-divisor scan to j ≤ 10⁷ (min dist = 4.8429e-8 at j = 1,786,683; min j·dist = 0.0865) and the companion C(S³×S³) Phase 4 nonlinear recursion and Route B reduction (10.5281/zenodo.25254812). All results concern a formal expansion at the tip and preliminary convergence diagnostics; convergence remains open and no complete G₂ metric is constructed.</p>",
   "keywords": [
     "G2 manifolds",
     "nearly Kähler",
     "conical singularities",
     "deformation theory",
-    "flag manifold"
+    "flag manifold",
+    "SAM-3"
   ],
   "license": "cc-by-4.0",
-  "access_right": "open"
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "10.5281/zenodo.25254812",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "10.5281/zenodo.25108131",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ]
 }

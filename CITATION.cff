@@ -5,8 +5,8 @@ authors:
   - family-names: Dykes
     given-names: Shawn Lee
 type: software
-date-released: 2026-12-11
-version: "1.0.0"
+date-released: 2026-12-18
+version: "1.1.0"
 license:
   - CC-BY-4.0
   - MIT
@@ -18,7 +18,12 @@ abstract: >-
   every order k ≥ 2, using an exactly proven operator identity and cited
   cone theory of Karigiannis and Lotay; the two remaining finite checks pass
   numerically through order 8, so the formal series is unobstructed through
-  order 8 within the framework tested. No complete G₂ metric is constructed.
+  order 8 within the framework tested. Version 1.1.0 adds a self-contained
+  exposition of motivation, significance, and methodology (doc 00) and
+  connects the formal expansion to the SAM-3 convergence programme (doc 13),
+  including the flag-cone small-divisor scan to j ≤ 10⁷ and the companion
+  C(S³×S³) Phase 4 / Route B reduction (DOI 10.5281/zenodo.25254812).
+  Convergence remains open and no complete G₂ metric is constructed.
 keywords:
   - G2 manifolds
   - nearly Kähler

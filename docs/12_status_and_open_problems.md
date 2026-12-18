@@ -23,7 +23,7 @@
 
 ## Open
 1. **All orders on C(F).** Non-resonance is proven for every k. The family (c) rank and gauge invertibility checks are numerical for k ≤ 8 and have not been run for k ≥ 9; a proof for all k (for example a closed form in j, as for check 1) is open.
-2. **Convergence** of the formal series near the vertex. Not addressed.
+2. **Convergence** of the formal series near the vertex. **Open [O]** (neither proved nor refuted). See `docs/13_convergence_and_small_divisors.md` for the Phase 3 flag-cone small-divisor scan (`j ≤ 10⁷`, `min dist = 4.8429e-8` at `j = 1,786,683`, `min j·dist = 0.0865`) and the companion `C(S³×S³)` Phase 3–4 study (`sam3-g2-s3s3cone` v1.1.0, DOI `10.5281/zenodo.25254812`), where Route A does not close in the tested model, actual nonlinear recursion to `N = 23` shows no worst-case small-divisor blowup, and Route B (weighted Mellin resolvent / fixed point) is reduced to three open lemmas (A, NB, K). Executing the analogous Route B resolvent and high-order recursion on `C(F)` and proving Lemmas A, NB, K remain open.
 3. **Existence of a CS G₂ manifold** with a singular point modelled on C(F) and leading deformation η₁, local or global. Not addressed; no complete G₂ metric is constructed or claimed.
 4. The other modes: the τ-odd rate-1 (1,1) mode, the rate-1.772 pair, the second S₃-even (2,2) mode at 3.685, the Z₃-only modes; and several modes switched on together.
 5. On C(CP³): a proof of the root formula for all sectors, and a reason for the excess 3.

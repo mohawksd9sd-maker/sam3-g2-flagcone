@@ -7,7 +7,14 @@ We identify a U(2)-invariant, non-cohomogeneity-one deformation mode of the flag
 
 The setting is the G₂ cone C(F) = (ℝ₊ × F, dr² + r²g) over the flag manifold F = SU(3)/T² with its homogeneous nearly Kähler structure. We list the homogeneous closed and coclosed deformations of the cone's G₂ structure by rate, pick one direction by a symmetry rule (U(2)-invariant, invariant under the permutation symmetry S₃, lowest positive rate), and solve the torsion-free equations for it as a formal power series in r at the tip. The series is solved with pure powers of r through order 5. A general framework then reduces each higher order to three finite linear-algebra checks. The first check, non-resonance, is proven for every order k ≥ 2: the link spectrum is derived in closed form in every sector (note 170), using an operator identity (Y) that is proven exactly by a symbolic normal-ordering computation (note 171), together with cited cone-theory steps of Karigiannis–Lotay. The other two checks (full rank of the G₂ rows of family (c), and invertibility of the gauge operator) pass numerically for orders 2 through 8, so the formal series is unobstructed through order 8 within the framework tested. The tightest gauge sectors were additionally checked with a validated interval-arithmetic invertibility bound on the computed operator. The mode is not among the known nearly Kähler deformations (Moroianu–Nagy–Semmelmann, Foscolo) and is not tangent to any cohomogeneity-one family. A companion computation on the cone over CP³ tests the same machinery, including a resonance at order 13 that was predicted in advance and found.
 
-**Scope.** Everything here concerns a formal expansion at the tip of the cone. No complete G₂ metric is constructed or claimed, and convergence of the series is not addressed. A negative or unfinished result means "not found within the framework tested".
+**Exposition & Methodology (start here).** For a self-contained exposition of the geometric motivation, significance, detailed methodology, and connection to the convergence programme, see [`docs/00_exposition_motivation_methodology.md`](docs/00_exposition_motivation_methodology.md) and [`docs/13_convergence_and_small_divisors.md`](docs/13_convergence_and_small_divisors.md).
+
+**Companion repositories.** This work is part of a unified study across the three nontrivial homogeneous nearly Kähler $G_2$ cones:
+- $C(\mathrm{SU}(3)/T^2)$ (this repository, concept DOI `10.5281/zenodo.25094186`),
+- $C(\mathbb{CP}^3)$: [`sam3-g2-cp3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-cp3cone) (concept DOI `10.5281/zenodo.25108130`),
+- $C(S^3 \times S^3)$ (including the Phase 4 convergence & Route B study): [`sam3-g2-s3s3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-s3s3cone) v1.1.0 (DOI `10.5281/zenodo.25254812`).
+
+**Scope.** Everything here concerns a formal expansion at the tip of the cone and preliminary convergence diagnostics. Convergence of the formal series remains open (neither proved nor refuted), and no complete $G_2$ metric or conically singular $G_2$ manifold is constructed or claimed. A negative or unfinished result means "not found within the framework tested".
 
 ## What is proven, what is computed, what is open
 Full list with references: `docs/12_status_and_open_problems.md`.
@@ -30,14 +37,16 @@ Full list with references: `docs/12_status_and_open_problems.md`.
 
 **Open**
 - Checks 2 and 3 for k ≥ 9, and a proof of them for all k (they are numerical for k ≤ 8). Unobstructedness at every order is conditional on these two checks.
-- Convergence of the formal series; existence of any conically singular G₂ manifold modelled on C(F) with this leading term.
+- Convergence of the formal series (see `docs/13_convergence_and_small_divisors.md` for the flag-cone small-divisor scan to j ≤ 10⁷ and the companion `sam3-g2-s3s3cone` v1.1.0 Phase 4 / Route B reduction to Lemmas A, NB, K); existence of any conically singular G₂ manifold modelled on C(F) with this leading term.
 - The other modes in the list, and several modes together.
 - Expert confirmation of the points flagged in doc 04 §3, doc 08 §8 and doc 10 §3.
 
 ## Contents
 | path | what |
 |---|---|
+| `docs/00` | self-contained exposition: motivation, significance, detailed methodology, and convergence connection |
 | `docs/01`–`docs/12` | the write-up, in reading order; `docs/PROVENANCE.md` maps each doc to the original working notes |
+| `docs/13` | convergence programme: flag-cone small-divisor scan (j ≤ 10⁷) and companion C(S³×S³) Phase 4 / Route B status |
 | `notes/` | working notes with full tables: 169 (finite checks at kλ₁, k = 2…8), 170 (closed-form link spectra in every sector), 171 (exact proof of identity (Y); checks 2–3 at k = 7, 8; validated bound for the tightest gauge sectors). Their numbering continues the original working notes (up to 168), which `docs/` rewrites; see `docs/PROVENANCE.md` |
 | `code/` | computation code, one folder per topic (module names kept from the working notes so stored results stay consistent) |
 | `checks/`, `results/` | the finite-check code at kλ₁ and for notes 170–171, with JSON outputs and logs |
