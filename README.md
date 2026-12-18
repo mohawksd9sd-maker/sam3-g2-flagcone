@@ -14,6 +14,8 @@ The setting is the G₂ cone C(F) = (ℝ₊ × F, dr² + r²g) over the flag man
 - $C(\mathbb{CP}^3)$: [`sam3-g2-cp3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-cp3cone) (concept DOI `10.5281/zenodo.25108130`),
 - $C(S^3 \times S^3)$ (including the Phase 4 convergence & Route B study): [`sam3-g2-s3s3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-s3s3cone) v1.1.0 (DOI `10.5281/zenodo.25254812`).
 
+**Convergence working record (Phases 1–4).** The full working record of the convergence investigation — the Phase 1 and Phase 2 reports, the Phase 3 report with its scripts, results and logs, and the Phase 4 report with its scripts, per-level results for N = 2 to 23 and Route B results — is in [`convergence/`](convergence/README.md). Convergence remains open (neither proved nor refuted).
+
 **Scope.** Everything here concerns a formal expansion at the tip of the cone and preliminary convergence diagnostics. Convergence of the formal series remains open (neither proved nor refuted), and no complete $G_2$ metric or conically singular $G_2$ manifold is constructed or claimed. A negative or unfinished result means "not found within the framework tested".
 
 ## What is proven, what is computed, what is open

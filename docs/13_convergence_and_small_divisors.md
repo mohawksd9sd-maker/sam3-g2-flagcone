@@ -87,3 +87,19 @@ To bring the flag cone $C(\mathrm{SU}(3)/T^2)$ to the same Route B footing as $C
 2. **Exact-cone Mellin resolvent bound** $\sup_{\tau, j} \|T(\mu + i\tau)\|$ on $C(F)$.
 3. **High-order nonlinear recursion** on $C(F)$ beyond order 5 (matching the $N = 23$ run on $C(S^3 \times S^3)$) to test whether near-resonant gains are similarly suppressed in the $\mathrm{U}(2)$-invariant flag-cone series.
 4. **Proof of Lemmas A, NB, and K** on $C(F)$ (and on $C(S^3 \times S^3)$) to establish local existence of a torsion-free $G_2$-structure near the vertex $r = 0$.
+
+---
+
+## 5. Further Open Items of the Route B Programme, and the Full Working Record
+
+*Added 18 Dec 2026 (Shawn Lee Dykes). Additive: nothing above is changed.*
+
+Section 3 lists the three open lemmas A, NB and K to which the Route B existence argument on $C(S^3 \times S^3)$ is reduced. The Phase 4 working record lists further open items, which are also open:
+
+4. **Lemma G (gauge) [O]:** the sector-wise minimum-norm gauge must be equivalent to an elliptic slice, so that Lockhart–McOwen Fredholm theory applies literally. The Phase 4 status table records Fredholmness and the index on the truncated cone as proved *given* Lemma G. Lemma G is needed if the result is phrased in Fredholm language.
+5. **Lemma R-completeness [O] in general:** $M(\lambda)$ degenerates only at $\gamma$-roots and $T$-singular rates, for all sectors. This is verified numerically for $a+b+c \le 18$ and for the $K$-family with $a \le 120$, but not proved in general. The Casimir bound (no sector with $a+b+c \ge 11$ has a root in the Route B window) is conditional on it.
+6. **Formal series convergence, as an independent check [O]:** more levels of the nonlinear recursion ($N \ge 30$ with an enlarged lean basis), or an analytic majorant that uses the observed suppression of the near-resonant gains.
+
+None of these is proved. **Convergence of the formal series remains [O], neither proved nor refuted**, and no complete $G_2$ metric is claimed.
+
+The full working record of the convergence investigation (Phases 1–4: the Phase 1 and Phase 2 reports, the Phase 3 report with its scripts, results and logs, and the Phase 4 report with its scripts, the per-level results for $N = 2, \dots, 23$ and the Route B results) is collected in [`convergence/`](../convergence/README.md) in this repository.
