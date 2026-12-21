@@ -5,28 +5,34 @@ authors:
   - family-names: Dykes
     given-names: Shawn Lee
 type: software
-date-released: 2026-12-18
-version: "1.1.0"
+date-released: 2026-12-21
+version: "1.3.0"
+doi: 10.5281/zenodo.25094186
+repository-code: "https://github.com/mohawksd9sd-maker/sam3-g2-flagcone"
 license:
   - CC-BY-4.0
   - MIT
 abstract: >-
-  We identify a U(2)-invariant, non-cohomogeneity-one deformation mode of the
-  flag cone C(SU(3)/T²) with indicial root (−7+√129)/2. Its formal power
-  series at the tip of the G₂ cone over the homogeneous nearly Kähler flag
-  manifold is computed directly through order 5. Non-resonance is proven at
-  every order k ≥ 2, using an exactly proven operator identity and cited
-  cone theory of Karigiannis and Lotay; the two remaining finite checks pass
-  numerically through order 8, so the formal series is unobstructed through
-  order 8 within the framework tested. Version 1.1.0 adds a self-contained
-  exposition of motivation, significance, and methodology (doc 00) and
-  connects the formal expansion to the SAM-3 convergence programme (doc 13),
-  including the flag-cone small-divisor scan to j ≤ 10⁷ and the companion
-  C(S³×S³) Phase 4 / Route B reduction (DOI 10.5281/zenodo.25254812).
-  Convergence remains open and no complete G₂ metric is constructed.
+  We investigate U(2)×S3-invariant, non-cohomogeneity-one torsion-free G₂
+  deformations of the flag cone C(SU(3)/T²) seeded by the unique lowest
+  positive-rate invariant mode η₁ in V_(2,2) with indicial exponent
+  λ₁ = (−7+√129)/2. Version 1.3.0 adds the 13-page Phases 1–9 manuscript
+  (paper/PAPER_SAM3_FLAGCONE_CONVERGENCE.pdf/.tex/.md) and full clean-room
+  verification suite (phases1_9/, 87/87 checks across 8 standalone scripts):
+  all-orders formal unobstructedness (Open Problem 1 closed via exact
+  Q(√3)[λ] normal ordering), smooth local existence framework on (0, r₀]×F,
+  exact cohomogeneity 3, all-5-branches Q(√129) Diophantine and Siegel–Pöschel
+  bounds, exact Gevrey-1 convergence (R_B > 0), conditional Nash–Moser–Zehnder
+  closure under Hypothesis (H), 35-component recursion through N = 26, and
+  direct nonlinear Hitchin BVP solves (j ≤ 6, ||rF|| = 1.33e-14 at ε = 0.02)
+  revealing trans-series boundary modes. Unconditional Gevrey-0 convergence
+  (R₀ > 0) / Hypothesis (H) and a certified Sobolev bound for ε₀ remain open;
+  no complete G₂ metric is claimed.
 keywords:
   - G2 manifolds
   - nearly Kähler
   - conical singularities
   - deformation theory
   - flag manifold
+  - Gevrey convergence
+  - Nash-Moser

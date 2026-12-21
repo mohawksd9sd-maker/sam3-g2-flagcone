@@ -1,0 +1,27 @@
+==============================================================================================
+SAM-3 FLAG-CONE PHASE 8: FRONT A (CANCELLATION), FRONT B (COHOMOGENEITY/PDE), FRONT C (SHOOTING)
+==============================================================================================
+
+--- PART 1: Self-Contained GT SU(3) Engine, Complex Theta(phi) & Analytical DTheta ---
+[PASS] 1.1 Gelfand-Tsetlin SU(3) harmonic engine (j=0..28): d_F^2=0, Delta_0=c_j I, exact L^2(S^2_++) quadrature — max||d^2||=5.20e-11, max_rel||Delta_0-c_j I||=5.25e-15, L^2_orth(j=28)=9.54e-14
+[PASS] 1.2a Unique real U(2)xZ_3-invariant main mode eta_1 in V_{(2,2)} (tau=+1 by Phase 1 Check 4.2) — Z3_sv=6.13e-14, imag=2.19e-13, ||d eta1||=1.15e-15, ||d* b1||=7.73e-16, ||dTh'(eta1)||=5.11e-15
+[PASS] 1.2 Analytical Fréchet derivative DTheta(phi)[dphi] on real & complex G2 3-forms (+ wrong-sign neg ctrl) — real_rel_err=3.62e-10, complex_rel_err=3.66e-10, wrong_sign_neg_ctrl=5.310
+[PASS] 1.3 Exact N=1..14 pure-power-law series via Cauchy-FFT: d(eta_14)=0 & d(Theta_14)=0 — ||eta_14||_L2=7.945108e+05, ||eta_14||^(1/14)=2.6390, max_j||d_3 eta_14||/||eta_14||=1.50e-13, max_j||d_4 Theta_14||/||eta_14||=2.61e-08
+
+--- PART 2 (Front A): Exact Mechanism of Resonant Cancellation Along Newton Path ---
+[PASS] 2.1 Front A: Exact Hitchin/Bianchi decomposition at (14,16) (+ random-4-form neg ctrl) — Omega2_7=4.77e-08, nonBianchi=1.77e-08, Bianchi=1.000000, Q8c=0.0181 (dim=45), c8=0.00645, cos=0.999920; neg_ctrl: Omega2_7=0.641, nonBianchi=0.440
+[PASS] 2.2 Front A: Global all-degrees nonlinear cancellation at (14,16) (m=2..8 & pairs (1,13)/(6,8)) — ||vs||_true=2.033e+03; m=2:3.119e+04 (15.3x), m=3:7.424e+04 (36.5x), m=4:5.940e+04 (29.2x), m=5:1.158e+04, cum(2..8)=1.953e+03; pair(1,13)=5.849e+04 (28.8x), pair(6,8) c8=0.01599
+[PASS] 2.3 Front A: PDE-breaking smooth closed perturbations destroy (14,16) Q8c cancellation — ratio ||vs||/||vs||_true: +10%eta1=2.02x, +10%eta8=1.95x, +10%eta13=1.96x, -eta2=16.33x
+[PASS] 2.4 Front A: Actual Newton steps N=4->8, 5->10, 6->12, 7->14 order-doubling & residual alignment — N=4->8(j=9):err=1.3e-11,R_c8=0.345(cos=0.9889)->Sum_c8=0.4031(cos=0.78337) | N=5->10(j=12):err=2.6e-10,R_c8=0.082(cos=0.9871)->Sum_c8=0.0481(cos=0.99706) | N=6->12(j=14):err=4.4e-09,R_c8=0.080(cos=0.9888)->Sum_c8=0.0298(cos=0.99880) | N=7->14(j=16):err=9.0e-08,R_c8=0.110(cos=0.9897)->Sum_c8=0.0064(cos=0.99992)
+
+--- PART 3 (Front B): Exact Cohomogeneity & Fuchsian / Elliptic Cylinder Structure ---
+[PASS] 3.1 Front B: Exact cohomogeneity of U(2) on F=SU(3)/T^2 (=2) and C(F) (=3) (+ singular stratum neg ctrl) — generic_orbit_dim=4 (20/20 pts, min_sv=0.2624), cohom(F)=2, cohom(C(F))=3 (no 2D PDE reduction); singular g=I orbit_dim=2
+[PASS] 3.2 Front B: Fuchsian weight-0 obstruction (||d_F||/j = O(1) at z^0) & unbounded positive cylinder spectrum — ||d_F^(3)||/j at j=4,8,16,28=[2.775, 2.382, 2.189, 2.108] (z-weight 0 -> Baouendi-Goulaouic obstructed); near-resonances |n*lam1-r_+(j)|: (14,16)=0.05991, (25,28)=0.00505, (81,89)=0.00199, (204,223)=0.00149
+
+--- PART 4 (Front C): Route A Boundary-to-Indicial Equivalence & Finite-Sector Shooting ---
+[PASS] 4.1 Front C: Exact Green's-function / Mellin-residue boundary-indicial identity at j=3,12,14,16 (+ b=0 neg ctrl) — FD-BVP vs exact Mellin formula max_rel_err=1.68e-04 (j=3(err=1.4e-06), j=12(err=1.4e-05), j=14(err=1.9e-05), j=16(err=2.3e-05)); neg_ctrl (b_3=0) excites r^(r_+(3)) with exact amplitude |c_3|=5.9271e-03
+[PASS] 4.2 Front C: Finite-sector shooting (j=3..6) well-posed by IFT (D_b c = I + O(eps)), quadratic Newton convergence — ||c(0)||=5.972e-03 -> ||c(b*)||=4.00e-19 in 6 Newton steps; D_b c(0)=I (sv=1.000000), D_b c(b*) sv in [0.999865, 1.000164]
+
+==============================================================================================
+PHASE 8 COMPLETE: 12/12 CHECKS PASSED in 370.2s
+==============================================================================================

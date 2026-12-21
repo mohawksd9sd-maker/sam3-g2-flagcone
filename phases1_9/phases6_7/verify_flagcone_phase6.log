@@ -1,0 +1,36 @@
+============================================================================================
+SAM-3 FLAG-CONE PHASE 6: ATTACKING THE SINGLE O(n) DERIVATIVE-LOSS FACTOR
+============================================================================================
+
+--- PART 1: Gelfand-Tsetlin SU(3) Harmonic Engine & Bianchi-Projected K_tilde ---
+[PASS] 1.1 Gelfand-Tsetlin SU(3) harmonic engine (j=0..28): d_F^2=0, Delta_0=c_j I, exact L^2(S^2_++) quadrature — max||d^2||=5.20e-11, max_rel||Delta_0-c_j I||=5.25e-15, L^2_orth(j=28)=9.54e-14
+[PASS] 1.2 Incremental Bryant/Hitchin power series Theta(phi) vs THETA_f & non-perturbative Theta (+ linear neg control) — O(eps^0)=0.00e+00, O(eps^1)=2.57e-16, O(eps^6) rem at eps=0.03=2.85e-11, linear-only err=4.78e-04
+[PASS] 1.3 Unique real U(2)xZ_3-invariant main mode eta_1 in V_{(2,2)} (tau=+1 by Phase 1 Check 4.2) — Z3_sv=6.13e-14, imag=2.19e-13, ||d eta1||=1.15e-15, ||d* b1||=7.73e-16, ||dTh'(eta1)||=5.11e-15
+
+--- PART 2: Bianchi-Projected K_tilde & Angle 2 No-Go Theorems ---
+[PASS] 2.1 Bianchi-projected K_tilde matches exact gamma_8^coc norm at (n=25, j=28) (free of Q_0 poles) — ||Kt_(25,28)||=11489.635097, exact=11489.635097, rel_err=9.84e-12
+[PASS] 2.2 Angle 2 No-Go (Hodge-Poincare): exact identity K_tilde == -(M_B)^{-1} P_{coex,B} (+ diffeomorphism neg control) — max||Kt - (-M_B^-1 P_coex)||=4.29e-10, max|1/smin - ||Kt|||=1.83e-10; un-gauged neg-ctrl smin=1.40e-17
+[PASS] 2.3 Angle 2 No-Go (potential beta_n & static weight e^{rho j}): (n+j)||K_beta|| ~ Theta(||Kt||), e^{rho j} cannot beat n! — at (25,28): (n+j)||K_beta||=7460.1 vs ||Kt||=11489.6 (ratio=0.6493); log(e^(-2n)*n!) at n=30: 14.66 -> +inf
+
+--- PART 3: Angle 1 — Actual G2 Nonlinearity Cancellation & Harmonic Ridge (N = 1..14) ---
+ n j_r j_pk   ||Kt||  rho_eff rho/||Kt||       g8   cancel8  E_res/L2
+ 2   3    3    81.42   10.252    0.12592   1.4326   0.40965    0.9562
+ 3   4    4    43.86    2.910    0.06635   0.9426   0.58982    0.6782
+ 4   5    5    32.24    8.381    0.26000   4.5126   0.80619    0.8580
+ 5   6    6    26.70    2.348    0.08797   1.7633   0.75865    0.7961
+ 6   7    7    23.48    2.631    0.11205   2.6085   0.52185    0.6615
+ 7   8    8    21.39    2.521    0.11785   3.0711   0.66275    0.7724
+ 8  10   10   111.94    3.084    0.02755   0.3532   0.15088    0.6511
+ 9  11   10   230.90    0.651    0.00282   0.3782   0.08401    0.1885
+10  12    9   101.74    0.648    0.00637   0.1658   0.04812    0.1383
+11  13   11   723.79    1.228    0.00170   0.2347   0.08131    0.3641
+12  14   11   169.35    0.533    0.00315   0.0717   0.02976    0.0903
+13  15   13   275.91    1.335    0.00484   0.0550   0.01491    0.3302
+14  16   13   567.05    0.581    0.00103   0.0184   0.00645    0.0809
+[PASS] 3.1 Exact N=1..14 recursion + 99.36% resonant cancellation at (14,16): rho_eff=0.581 vs ||Kt||=567.05 — at (14,16): ||Kt||=567.05, rho_eff=0.581 (976x below ||Kt||), g8=0.0184, cancel8=0.00645 (vs j=12:0.991, j=17:0.0658); |rad8|/|Th|=1.4255, |tan8|/|Th|=1.4288
+[PASS] 3.2 Negative control: random closed 3-forms at (14,16) have NO 99.4% cancellation (dynamical, not algebraic) — 12 basis-invariant random closed 3-form draws: g8 [min=0.35599, median=0.73276, max=1.65347] (vs true 0.0184), cancel8 [min=0.10712, median=0.14828, max=0.19245] (vs true 0.00645); g8 draws=[0.72627, 0.63811, 0.89675, 0.73926, 0.63161, 1.04769, 0.71616, 0.42245, 0.85639, 0.35599, 0.77835, 1.65347], cancel8 draws=[0.10712, 0.16094, 0.16196, 0.12623, 0.14695, 0.15426, 0.14961, 0.13246, 0.15533, 0.10837, 0.19245, 0.11637]
+[PASS] 3.3 Harmonic peak stays below resonant ridge (j_pk < j_res for n=9..14) with shrinking E_res/L2 — n=2: E_res/L2=95.6% (j_pk=3=j_res); n=14: E_res/L2=8.09% (j_pk=13<j_res=16)
+
+============================================================================================
+SUMMARY: 9/9 CHECKS PASSED in 97.7s
+============================================================================================

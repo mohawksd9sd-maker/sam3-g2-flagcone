@@ -1,0 +1,30 @@
+==================================================================================
+SAM-3 FLAG-CONE PHASE 3: ZERO-DERIVATIVE-LOSS ELLIPTIC BVP & EXISTENCE — VERIFIER
+==================================================================================
+
+--- PART 1: Principal Symbol Ellipticity (alpha = 3/2) & Lopatinskii-Shapiro ---
+[PASS] 1.1 Principal symbol at alpha=3/2: sigma_2(L_0)(xi) == |xi|^2 I_14 (200 dirs + neg controls) — max_err(3/2)=3.42e-15; neg_controls: a=0:2.449, a=1:0.816, a=2:0.816
+[PASS] 1.2 Lopatinskii-Shapiro ellipticity of B_tilde across 250 random xi' in S^5 (+ neg control) — uniform sigma_min=0.326879, sigma_max=1.538189; neg_control(13 BCs) rank=13<14
+
+--- PART 2: Exact Q(sqrt(3))[mu] Normal-Ordering Proof of All-Sectors Indicial Gap ---
+[PASS] 2.1 Exact Q(sqrt(3))[mu] Q_0(mu) identities (pinned signs + neg controls) — Q0_tt exact (dd*=-2/3, neg_flip=FAIL), Q0_ft = -1*(2/3)*(mu+1)*d*_F (neg_flip=FAIL)
+[PASS] 2.2 Exact Q(sqrt(3)) All-Sectors Zero-Kernel Identity: Delta_F^(1) == Cas - 2 M1 + Cauchy-Schwarz — Phi6^T Phi6=I/2, Delta1==Cas-2M1 (neg_flip=FAIL), ||*b+b^phi||=3.38e-15 (neg=7.48), min CS margin=2.5625
+[PASS] 2.3 Coupled radial-exact block in exact Q(sqrt(3))[nu]: indicial polynomial c_j = (nu+1)(nu+6), zero roots mu=nu+1 in (-2j-3, 2j-2) for all j>=2 (+ neg controls) — Rf=(2/3)c[c-(nu+1)(nu+6)]:True, Rt=(2/3)(nu+4)d_F[c-(nu+1)(nu+6)]:True, coclosed (nu+6)/c:True, neg controls fail:True; j=2..500 min margin above 2j-2 = 1.5011, below -2j-3 = 1.5011
+
+--- PART 3: Sector-by-Sector BVP Invertibility & Explicit Green's Function on (0, 1] ---
+[PASS] 3.0 Full S_3 transposition tau = Ad(P12) o conj preserves phi_C (det=+1, tau^2=I) — det(tau)=+1.0, ||tau(om)-om||=1.57e-16, ||tau(rho_+)-rho_+||=0.00e+00
+[PASS] 3.1 Sector (0,0) Z_3-invariant Omega^2_{14} is trivial — d14=0
+[PASS] 3.2 Sector (1,1) Index-0 Bianchi BVP at nu_beta=3/2 is invertible + exact deg 2*d14 — d14=4, deg=8, sym_err=7.99e-15, 2 modes vs 2 BCs, sigma_min=2.484236
+[PASS] 3.3.2 Sector (2,2) Index-0 BVP invertible + exact deg 2*d14 + strip (-7,2) clear — d14=8, deg=16, sym_err=4.97e-14, sigma_min=0.299870
+[PASS] 3.4 Explicit Green's function ODE solve in (2,2): PDE + Bianchi + outer BCs ALL verified — max||L0 b - f||=2.11e-13, max||d*_0 b||=1.48e-14, ||B_tilde b(1)||=1.17e-14 (||f0||=53.255)
+[PASS] 3.3.3 Sector (3,3) Index-0 BVP invertible + exact deg 2*d14 + strip (-9,4) clear — d14=12, deg=24, sym_err=9.06e-14, sigma_min=0.149178
+
+--- PART 4: Finite-Epsilon Nonlinear G2 Bianchi Identity & Omega^2_{14} Isomorphism ---
+[PASS] 4.1 Finite-epsilon (eps=0.05) isomorphism pi_{14}^(phi_0): Lambda^2_{14}(phi) -> Lambda^2_{14}(phi_0) — sigma_min=0.999816, sigma_max=1.000000
+[PASS] 4.2 Real FD nonlinear Bianchi identity (+ non-closed control) & ZERO 3rd-order derivative loss — closed ||pi_7||=1.61e-12 (||*dTh||=0.247), nonclosed ||pi_7||=0.0297; D^3-pert: F_new=3.36e-13, dTh=2.07e-12, F_old=0.1292
+[PASS] 4.3 Sector (2,2) Bianchi IBP boundary flux of w = d^*_0 beta = (r^{3/2} - r^3) w_0: vanishes at r=1, decays as delta^{2mu1+5} (+ neg control) — ||w0||=3.4043, beta0 in Lambda14 err=7.3e-16, mu-indep err=1.5e-15; I(1)=0.0e+00, I(1e-2)=1.217e-15, I(1e-4)=1.220e-31, I(1e-6)=1.220e-47, ratio=1.000e-16 vs delta^8=1.0e-16; neg(r^1.5 w_0) I(1)=1.220e+01
+
+==================================================================================
+SUMMARY: 14/14 CHECKS PASSED in 28.41s
+ALL FLAG-CONE PHASE 3 ELLIPTIC EXISTENCE CHECKS PASSED: True
+==================================================================================

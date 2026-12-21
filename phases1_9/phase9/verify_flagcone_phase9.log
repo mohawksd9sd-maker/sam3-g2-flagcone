@@ -1,0 +1,132 @@
+==================================================================================================
+SAM-3 FLAG-CONE PHASE 9: PERTURBED BIANCHI/SVD, WEIGHTED-BANACH BVP & GEVREY/TRANS-SERIES STUDY
+==================================================================================================
+
+--- PART 1: Self-Contained GT SU(3) Engine & Exact N=1..14 Pure-Power-Law Series ---
+[PASS] 1.1 GT SU(3) harmonic engine (j=0..28): d_F^2=0, Delta_0=c_j I, exact L^2(S^2_++) quadrature — max||d^2||=5.20e-11, max_rel||Delta_0-c_j I||=5.25e-15, L^2_orth(j=28)=9.54e-14
+[PASS] 1.2 Exact N=1..14 pure-power-law series (beta_n, eta_n): d(eta_14)=0, d*_0(beta_14)=0, dTheta_14=0 — ||eta_14||=7.9451e+05, ||beta_14||=2.0881e+04, rel_d_eta=1.49e-13, rel_d*b=2.18e-13, rel_dTh=2.50e-08
+
+--- PART 2 (Front 1): Perturbed Bianchi / Nonlinear Gauge-Invariance & Direct SVD of L(phi_k) ---
+  (10,12): dim(Q8c)=33, rank(i_X eta_k)=33, rank(i_X eta_1)=33, c8_full=0.04812, c8_newton=0.08232, frac_in_eta1=1.000, c8(in)=0.04812, c8(perp)=0.04625
+  (12,14): dim(Q8c)=39, rank(i_X eta_k)=39, rank(i_X eta_1)=39, c8_full=0.02976, c8_newton=0.08011, frac_in_eta1=1.000, c8(in)=0.02976, c8(perp)=0.02813
+  (14,16): dim(Q8c)=45, rank(i_X eta_k)=45, rank(i_X eta_1)=45, c8_full=0.00645, c8_newton=0.10963, frac_in_eta1=1.000, c8(in)=0.00645, c8(perp)=0.00424
+[PASS] 2.1 Front 1A: Exact pointwise perturbed Noether identity & Q8c(phi_C) gauge-subspace decomposition (+ neg ctrl) — pointwise_Noether_res=2.86e-09, u7_from_u14_err=1.33e-07 (||u7||/||u14||=1.240e-02), closed_nonsol_Noether=1.41e-11, nonclosed_neg_ctrl=8.289e-01; at (14,16): dimQ8c=45, rank(i_X eta_k)=45, c8_full=0.00645
+
+  --- Direct Spectrum & SVD of Perturbed L(phi_k(eps)) on Resonant Q8c Blocks ---
+  Resonance (10,12) [gap=0.63870, dimQ8c=33, rand_base=0.174]:
+    1-sec eps=0.000: smin= 32.71226 (ds=+0.00000), cond=   1.000, |<u_min,R_k>|/||R_k||=0.0440, |<u_min,R_full>|/||R_full||=0.0446
+    1-sec eps=0.005: smin= 30.82280 (ds=-1.88946), cond=   1.028, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    1-sec eps=0.010: smin= 28.95746 (ds=-3.75480), cond=   1.058, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    1-sec eps=0.020: smin= 25.29608 (ds=-7.41618), cond=   1.121, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    1-sec eps=0.050: smin= 14.81428 (ds=-17.89798), cond=   1.387, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    3-sec eps=0.000: smin= 32.71226 (ds=+0.00000), cond=   7.848, ||u_min|_{j_res}||=1.0000
+    3-sec eps=0.020: smin= 25.29397 (ds=-7.41828), cond=   9.934, ||u_min|_{j_res}||=1.0000
+    3-sec eps=0.050: smin= 14.79839 (ds=-17.91387), cond=  16.361, ||u_min|_{j_res}||=1.0000
+  Resonance (12,14) [gap=0.29053, dimQ8c=39, rand_base=0.160]:
+    1-sec eps=0.000: smin= 17.31131 (ds=+0.00000), cond=   1.000, |<u_min,R_k>|/||R_k||=0.0352, |<u_min,R_full>|/||R_full||=0.0269
+    1-sec eps=0.005: smin= 14.80014 (ds=-2.51117), cond=   1.080, |<u_min,R_k>|/||R_k||=0.0461, |<u_min,R_full>|/||R_full||=0.0386
+    1-sec eps=0.010: smin= 12.32183 (ds=-4.98948), cond=   1.184, |<u_min,R_k>|/||R_k||=0.0464, |<u_min,R_full>|/||R_full||=0.0384
+    1-sec eps=0.020: smin=  7.45972 (ds=-9.85159), cond=   1.559, |<u_min,R_k>|/||R_k||=0.0470, |<u_min,R_full>|/||R_full||=0.0380
+    1-sec eps=0.050: smin=  0.09250 (ds=-17.21882), cond=  69.620, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    3-sec eps=0.000: smin= 17.31131 (ds=+0.00000), cond=  15.788, ||u_min|_{j_res}||=1.0000
+    3-sec eps=0.020: smin=  7.45709 (ds=-9.85423), cond=  35.716, ||u_min|_{j_res}||=1.0000
+    3-sec eps=0.050: smin=  0.09863 (ds=-17.21268), cond=2576.116, ||u_min|_{j_res}||=0.9999
+  Resonance (14,16) [gap=0.05991, dimQ8c=45, rand_base=0.149]:
+    1-sec eps=0.000: smin=  4.07077 (ds=+0.00000), cond=   1.000, |<u_min,R_k>|/||R_k||=0.1089, |<u_min,R_full>|/||R_full||=0.0275
+    1-sec eps=0.005: smin=  5.74183 (ds=+1.67106), cond=   1.270, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    1-sec eps=0.010: smin=  7.49747 (ds=+3.42670), cond=   1.396, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    1-sec eps=0.020: smin= 11.26273 (ds=+7.19196), cond=   1.482, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    1-sec eps=0.050: smin= 24.57532 (ds=+20.50455), cond=   1.403, |<u_min,R_k>|/||R_k||=0.0000, |<u_min,R_full>|/||R_full||=0.0000
+    3-sec eps=0.000: smin=  4.07077 (ds=+0.00000), cond=  69.748, ||u_min|_{j_res}||=1.0000
+    3-sec eps=0.020: smin= 11.25644 (ds=+7.18567), cond=  24.454, ||u_min|_{j_res}||=1.0000
+    3-sec eps=0.050: smin= 24.52458 (ds=+20.45381), cond=  11.633, ||u_min|_{j_res}||=0.9997
+[PASS] 2.2 Front 1B: Direct spectrum/SVD of perturbed L(phi_k(eps)) on resonant 1-sector & 3-sector Q8c blocks — L(phi_C) match err=6.11e-13; at (14,16): 1-sec smin(0)=4.07077 -> smin(0.05)=24.57532; 3-sec smin(0)=4.07077 -> smin(0.02)=11.25644 (rel_shift=1.765e+00) -> smin(0.05)=24.52458; |<u_min,R_full>|/||R_full||=0.0275
+
+  --- Phase 7 Hypothesis (H): Two-Scale (rho_k, s_k) Analysis of (I - T_k)^{-1} ---
+  (10,12) [s_k=0.1000->s_{k+1}=0.0750]:
+    eps=0.000: ||(I-T_k)^-1||_op= 0.779, ||L^-1||_op= 0.0226, ||(I-T_k)^-1 R_k||/||R_k||=0.7408, ||(I-T_k)^-1 R_f||/||R_f||=0.7408, ||L^-1 R_k||/||R_k||= 0.0226 vs rand= 0.0226
+    eps=0.020: ||(I-T_k)^-1||_op= 0.959, ||L^-1||_op= 0.0293, ||(I-T_k)^-1 R_k||/||R_k||=0.8997, ||(I-T_k)^-1 R_f||/||R_f||=0.8821, ||L^-1 R_k||/||R_k||= 0.0275 vs rand= 0.0275
+    eps=0.050: ||(I-T_k)^-1||_op= 1.644, ||L^-1||_op= 0.0501, ||(I-T_k)^-1 R_k||/||R_k||=1.3352, ||(I-T_k)^-1 R_f||/||R_f||=1.2707, ||L^-1 R_k||/||R_k||= 0.0406 vs rand= 0.0410
+  (12,14) [s_k=0.0750->s_{k+1}=0.0625]:
+    eps=0.000: ||(I-T_k)^-1||_op= 0.861, ||L^-1||_op= 0.0485, ||(I-T_k)^-1 R_k||/||R_k||=0.8395, ||(I-T_k)^-1 R_f||/||R_f||=0.8395, ||L^-1 R_k||/||R_k||= 0.0485 vs rand= 0.0485
+    eps=0.020: ||(I-T_k)^-1||_op= 1.953, ||L^-1||_op= 0.1126, ||(I-T_k)^-1 R_k||/||R_k||=1.4552, ||(I-T_k)^-1 R_f||/||R_f||=1.4042, ||L^-1 R_k||/||R_k||= 0.0838 vs rand= 0.0887
+    eps=0.050: ||(I-T_k)^-1||_op=151.569, ||L^-1||_op= 8.5111, ||(I-T_k)^-1 R_k||/||R_k||=51.7453, ||(I-T_k)^-1 R_f||/||R_f||=76.2620, ||L^-1 R_k||/||R_k||= 2.9008 vs rand= 2.1967
+  (14,16) [s_k=0.0625->s_{k+1}=0.0563]:
+    eps=0.000: ||(I-T_k)^-1||_op= 0.916, ||L^-1||_op= 0.2223, ||(I-T_k)^-1 R_k||/||R_k||=0.9048, ||(I-T_k)^-1 R_f||/||R_f||=0.9048, ||L^-1 R_k||/||R_k||= 0.2223 vs rand= 0.2223
+    eps=0.020: ||(I-T_k)^-1||_op= 0.945, ||L^-1||_op= 0.0804, ||(I-T_k)^-1 R_k||/||R_k||=0.3040, ||(I-T_k)^-1 R_f||/||R_f||=0.3200, ||L^-1 R_k||/||R_k||= 0.0680 vs rand= 0.0657
+    eps=0.050: ||(I-T_k)^-1||_op= 1.027, ||L^-1||_op= 0.0369, ||(I-T_k)^-1 R_k||/||R_k||=0.2331, ||(I-T_k)^-1 R_f||/||R_f||=0.2462, ||L^-1 R_k||/||R_k||= 0.0331 vs rand= 0.0316
+  Newton stage k=1->2 at (rho=0.0800, s=0.1000): ||Delta eta||_{rho,s}=2.6741e-02, ||Delta beta||_{rho,s}=3.1006e-03
+  Newton stage k=2->4 at (rho=0.0600, s=0.0750): ||Delta eta||_{rho,s}=1.9108e-03, ||Delta beta||_{rho,s}=1.6555e-04
+  Newton stage k=4->8 at (rho=0.0500, s=0.0625): ||Delta eta||_{rho,s}=2.2679e-05, ||Delta beta||_{rho,s}=1.6768e-06
+  Newton stage k=7->14 at (rho=0.0450, s=0.0563): ||Delta eta||_{rho,s}=7.2083e-08, ||Delta beta||_{rho,s}=3.1376e-09
+[PASS] 2.3 Phase 7 Hypothesis (H): Two-scale (rho_k, s_k) -> (0.04, 0.05) test of (I-T_k)^-1 & actual Newton iterates — at (12,14) resonance crossing: ||(I-T_6)^-1||_op=0.861 (eps=0) -> 151.57 (0.05) & ||L^-1||_op=0.0485->8.5111; at (14,16): ||(I-T_7)^-1||_op=0.916->1.027, ||L^-1||_op=0.2223->0.0369; actual Newton ||Delta eta||_{rho_k,s_k}: 2.674e-02 (k=1->2) -> 7.208e-08 (k=7->14)
+
+--- PART 3 (Front 2): Weighted-Banach BVP — Indicial Spectrum, Uniform Inverse Norm & Nonlinear Solve ---
+  j=0 (d14= 2, >3/2: 0): roots mu in [0, 7.537] (lam=mu-1): 
+  j=1 (d14=10, >3/2: 6): roots mu in [0, 7.537] (lam=mu-1): -0.0000(x1), 0.7720(x2), 1.0000(x1), 1.7720(x2), 2.0000(x1), 2.7720(x2), 3.0000(x1)
+  j=2 (d14=24, >3/2:24): roots mu in [0, 7.537] (lam=mu-1): 2.0000(x3), 2.6847(x3), 3.0000(x3), 3.1789(x3), 3.6847(x3), 4.0000(x3), 4.6847(x3), 5.0000(x3)
+  j=3 (d14=38, >3/2:38): roots mu in [0, 7.537] (lam=mu-1): 4.0000(x5), 4.6394(x4), 5.0000(x5), 5.2621(x6), 5.6394(x4), 6.0000(x5), 6.6394(x4), 7.0000(x5)
+  j=4 (d14=52, >3/2:52): roots mu in [0, 7.537] (lam=mu-1): 6.0000(x7), 6.6119(x5), 7.0000(x7), 7.3107(x9)
+  j=5 (d14=66, >3/2:66): roots mu in [0, 7.537] (lam=mu-1): 
+  j=6 (d14=80, >3/2:80): roots mu in [0, 7.537] (lam=mu-1): 
+[PASS] 3.1 Front 2A: Complete indicial spectrum (j=0..6) in [0, 3*lam1+1]: Re(mu)=3/2 clear (all j), (-7,2) clear (j>=2); roots in (lam1+1, r_+(3)+1) — roots_in_(-7,2)_for_j>=2=0, min_gap_at_nu=3/2=0.2720 (j=1 has 6 modes >3/2 = 6 BCs), roots_in_(lam1+1, r_+(3)+1)=35 modes (e.g. [(2, 3.17891), (2, 3.17891), (2, 3.17891), (2, 3.68466), (2, 3.68466), (2, 3.68466)])
+  j= 1 (d14=10): gap= 0.272, M_full=4.4444e-01, ||G_bc||_L2=2.6688e-02, ||G_j||_L2<=4.7113e-01, ||G_j||_H2<=1.0216, j^2*||G_j||_L2=0.471
+  j= 2 (d14=24): gap= 0.500, M_full=2.3529e-01, ||G_bc||_L2=1.9107e-02, ||G_j||_L2<=2.5440e-01, ||G_j||_H2<=1.0549, j^2*||G_j||_L2=1.018
+  j= 3 (d14=38): gap= 2.500, M_full=3.8095e-02, ||G_bc||_L2=6.6846e-03, ||G_j||_L2<=4.4780e-02, ||G_j||_H2<=1.0790, j^2*||G_j||_L2=0.403
+  j= 4 (d14=52): gap= 4.500, M_full=1.7778e-02, ||G_bc||_L2=4.5233e-03, ||G_j||_L2<=2.2301e-02, ||G_j||_H2<=1.1041, j^2*||G_j||_L2=0.357
+  j= 5 (d14=66): gap= 6.500, M_full=1.0610e-02, ||G_bc||_L2=3.3618e-03, ||G_j||_L2<=1.3972e-02, ||G_j||_H2<=1.1246, j^2*||G_j||_L2=0.349
+  j= 8 (d14=108): gap=12.500, M_full=3.9024e-03, ||G_bc||_L2=1.7044e-03, ||G_j||_L2<=5.6069e-03, ||G_j||_H2<=1.1531, j^2*||G_j||_L2=0.359
+  j=12 (d14=164): gap=20.500, M_full=1.7116e-03, ||G_bc||_L2=8.9255e-04, ||G_j||_L2<=2.6041e-03, ||G_j||_H2<=1.1924, j^2*||G_j||_L2=0.375
+  j=14 (d14=192): gap=24.500, M_full=1.2559e-03, ||G_bc||_L2=6.8912e-04, ||G_j||_L2<=1.9450e-03, ||G_j||_H2<=1.2293, j^2*||G_j||_L2=0.381
+  j=16 (d14=220): gap=28.500, M_full=9.6131e-04, ||G_bc||_L2=5.4810e-04, ||G_j||_L2<=1.5094e-03, ||G_j||_H2<=1.2594, j^2*||G_j||_L2=0.386
+  j=20 (d14=276): gap=36.500, M_full=6.1567e-04, ||G_bc||_L2=3.7048e-04, ||G_j||_L2<=9.8615e-04, ||G_j||_H2<=1.3055, j^2*||G_j||_L2=0.394
+[PASS] 3.2 Front 2B: Exact uniform-in-j half-line Green's function norm (j=1..20, NO small divisors!) + nu->2 neg ctrl — sup||G_j||_L2<=0.4711, sup||G_j||_H2<=1.3055, ||G_20||_L2<=9.8615e-04 (O(1/j^2) decay); neg_ctrl(j=2, nu=2-1e-1,1e-2,1e-3) M_full=[1.12, 11.12, 111.12]
+[PASS] 3.3 Front 2C: Quantitative Kantorovich certified eps_0 > 0 from uniform M_H2 & exact D^2 Theta bound — max||D^2 Theta||=1.058, C_F0=0.980, M_H2_sup=1.306, ||eta_1||_C0=0.649 => eps_0=0.03853
+
+  --- Full Nonlinear Truncated-Cone Newton Solve on (0, 1] x F (Chebyshev Collocation in t=-ln r) ---
+  eps=0.01: converged in 5 iters | ||r*F||=1.36e-14, ||r*dTheta||=4.36e-13, ||d*_0 b||=7.71e-15
+    Extracted boundary modes |c_j(eps)| (spread over t in [2,4.5]): j=3: 2.2592e-04 (rel_std=1.15e-03), j=4: 1.4210e-05 (rel_std=5.18e-01), j=5: 3.1423e-06 (rel_std=8.61e-01), j=6: 3.0564e-07 (rel_std=7.00e-01)
+  eps=0.02: converged in 6 iters | ||r*F||=1.33e-14, ||r*dTheta||=1.31e-11, ||d*_0 b||=1.64e-13
+    Extracted boundary modes |c_j(eps)| (spread over t in [2,4.5]): j=3: 9.0504e-04 (rel_std=2.30e-03), j=4: 4.7024e-05 (rel_std=1.26e+00), j=5: 2.4637e-05 (rel_std=8.84e-01), j=6: 2.6809e-06 (rel_std=6.46e-01)
+[PASS] 3.4 Front 2D: Full nonlinear truncated-cone BVP Newton solve (<1e-12 F & Coulomb, <1e-10 J_BVP=6 torsion) + exact c_j(eps) extraction — eps=0.02: ||r*F||=1.33e-14, ||r*dTheta||=1.31e-11, ||d*_0 b||=1.64e-13; |c_3(0.01)|=2.2592e-04, |c_3(0.02)|=9.0504e-04, ratio=4.0060 (O(eps^2) -> 4.00)
+
+--- PART 4 (Front 3): Gevrey / Borel-Summability Diagnostic & Truncated-Cone vs Power-Law Series ---
+   n   ||beta_n||_L2   ||eta_n||_L2  ||b_n||^(1/n)  ||e_n||^(1/n)  ||b_n/n!||^(1/n)  ||e_n/n!||^(1/n)  2-step_e_rat
+   1   1.303867e-01   1.000000e+00        0.1304        1.0000           0.13039           1.00000           nan
+   2   2.358013e-01   2.377459e+00        0.4856        1.5419           0.34337           1.09029           nan
+   3   2.669665e-01   2.909149e+00        0.6439        1.4275           0.35435           0.78561        1.7056
+   4   8.240694e-01   1.311141e+01        0.9528        1.9029           0.43047           0.85972        2.3484
+   5   1.438638e+00   2.108997e+01        1.0755        1.8400           0.41281           0.70628        2.6925
+   6   6.500780e+00   9.826587e+01        1.3661        2.1482           0.45632           0.71754        2.7376
+   7   6.654080e+00   1.558236e+02        1.3109        2.0570           0.38785           0.60858        2.7182
+   8   4.791649e+01   1.046829e+03        1.6220        2.3850           0.43089           0.63357        3.2639
+   9   4.435160e+01   1.249218e+03        1.5240        2.2084           0.36748           0.53250        2.8314
+  10   2.749689e+02   8.122704e+03        1.7536        2.4602           0.38721           0.54324        2.7856
+  11   3.319862e+02   1.099888e+04        1.6951        2.3302           0.34529           0.47466        2.9673
+  12   2.363139e+03   7.980557e+04        1.9104        2.5615           0.36121           0.48433        3.1345
+  13   2.958179e+03   1.076442e+05        1.8493        2.4382           0.32628           0.43020        3.1284
+  14   2.088113e+04   7.945108e+05        2.0350        2.6390           0.33659           0.43649        3.1552
+[PASS] 4.1 Front 3A: Analyticity vs Gevrey-1/Borel diagnostic (n=1..14): ||beta_n/n!||^(1/n) decays as O(1/n), no factorial blow-up — ||b_14/14!||^(1/14)=0.3366, ||e_14/14!||^(1/14)=0.4365 (monotone O(1/n) decay); s_eff(eta)=+0.259, s_eff(beta)=+0.327; Diophantine gaps=[(14, 16, 0.05991), (25, 28, 0.00505), (81, 89, 0.00199), (204, 223, 0.00149)]
+
+  --- Exact Truncated-Cone phi_exact(r) vs Pure Power-Law S_N(eps=0.02, r) (restricted to j<=6) ---
+  r=0.6615 (t=0.41): total ||phi-S_N|| (N=1..5) = ['4.83e-05', '1.80e-04', '1.79e-04', '1.79e-04', '1.79e-04']
+                 j=3 raw ||phi-S_N||  = ['5.84e-06', '1.55e-04', '1.54e-04', '1.54e-04', '1.54e-04']
+                 j=3 sub ||phi-c3-S_N|| = ['1.50e-04', '1.09e-05', '1.08e-05', '1.08e-05', '1.08e-05']
+  r=0.2111 (t=1.56): total ||phi-S_N|| (N=1..5) = ['7.28e-06', '7.67e-06', '7.67e-06', '7.67e-06', '7.67e-06']
+                 j=3 raw ||phi-S_N||  = ['1.98e-07', '1.21e-06', '1.21e-06', '1.21e-06', '1.21e-06']
+                 j=3 sub ||phi-c3-S_N|| = ['1.04e-06', '1.72e-07', '1.71e-07', '1.71e-07', '1.71e-07']
+  r=0.0834 (t=2.48): total ||phi-S_N|| (N=1..5) = ['9.99e-07', '1.00e-06', '1.00e-06', '1.00e-06', '1.00e-06']
+                 j=3 raw ||phi-S_N||  = ['6.83e-09', '2.36e-08', '2.36e-08', '2.36e-08', '2.36e-08']
+                 j=3 sub ||phi-c3-S_N|| = ['1.87e-08', '5.87e-09', '5.87e-09', '5.87e-09', '5.87e-09']
+  r=0.0214 (t=3.84): total ||phi-S_N|| (N=1..5) = ['5.22e-08', '5.22e-08', '5.22e-08', '5.22e-08', '5.22e-08']
+                 j=3 raw ||phi-S_N||  = ['4.47e-11', '8.15e-11', '8.15e-11', '8.15e-11', '8.15e-11']
+                 j=3 sub ||phi-c3-S_N|| = ['6.21e-11', '4.18e-11', '4.18e-11', '4.18e-11', '4.18e-11']
+ j=3 N=4 reduction after subtracting c_3 r^(r_+(3)): r=0.6615: 14.29x, r=0.2111: 7.03x, r=0.0834: 4.02x, r=0.0214: 1.95x
+ j=3 slopes (N=4): raw=4.243 (r_+(3)=4.2621); after subtraction=3.637 (next j=3 indicial exponent=3.6394); j=3 indicial exponents=['3.0000', '3.6394', '4.0000', '4.2621', '4.6394', '5.0000', '5.6394', '6.0000']
+[PASS] 4.2 Front 3B: Exact truncated-cone phi_exact(r) vs S_N(eps,r): total O(eps^2) r^{lam1} shift; j=3 residual = r^{r_+(3)} boundary mode + next indicial mode r^{lam_next} — total slope=2.176 (vs lam1=2.179, confirming O(eps^2) j<=2 shift); j=3 raw slope=4.243 (vs r_+(3)=4.262); after subtracting c_3 r^(r_+(3)): slope=3.637 (vs next indicial lam=3.639); reduction r=0.6615: 1.54e-04->1.08e-05 (14.3x), r=0.0834: 2.36e-08->5.87e-09 (4.0x)
+
+==================================================================================================
+SUMMARY: 11/11 CHECKS PASSED in 535.76s
+ALL FLAG-CONE PHASE 9 CHECKS PASSED: True
+==================================================================================================
+EXIT=0

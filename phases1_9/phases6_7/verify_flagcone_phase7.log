@@ -1,0 +1,27 @@
+==============================================================================================
+SAM-3 FLAG-CONE PHASE 7: QUASILINEAR NASH-MOSER / KAM & NONLINEAR ELLIPTIC CLOSURE ANALYSIS
+==============================================================================================
+
+--- PART 1: Self-Contained GT SU(3) Engine, Complex Theta(phi) & Analytical DTheta ---
+[PASS] 1.1 Gelfand-Tsetlin SU(3) harmonic engine (j=0..28): d_F^2=0, Delta_0=c_j I, exact L^2(S^2_++) quadrature — max||d^2||=5.20e-11, max_rel||Delta_0-c_j I||=5.25e-15, L^2_orth(j=28)=9.54e-14
+[PASS] 1.2a Unique real U(2)xZ_3-invariant main mode eta_1 in V_{(2,2)} (tau=+1 by Phase 1 Check 4.2) — Z3_sv=6.13e-14, imag=2.19e-13, ||d eta1||=1.15e-15, ||d* b1||=7.73e-16, ||dTh'(eta1)||=5.11e-15
+[PASS] 1.2 Analytical Fréchet derivative DTheta(phi)[dphi] on real & complex G2 3-forms (+ wrong-sign neg ctrl) — real_rel_err=3.62e-10, complex_rel_err=3.66e-10, wrong_sign_neg_ctrl=5.310
+[PASS] 1.3 Exact N=1..14 pure-power-law series via Cauchy-FFT: d(eta_14)=0 & d(Theta_14)=0 — ||eta_14||_L2=7.945108e+05, ||eta_14||^(1/14)=2.6390, max_j||d_3 eta_14||/||eta_14||=1.50e-13, max_j||d_4 Theta_14||/||eta_14||=2.61e-08
+
+--- PART 2: Theorem 1 — Exact Lower-Triangular z-Newton & Cross-Cancellation ---
+[PASS] 2.1 Theorem 1: Exact tangent identity (I - T_14)^{-1}[z eta_1] == sum n z^n eta_n — max_rel_err=8.04e-08; tangent(14,16): rho_eff=0.581, g8=0.01840, cancel8=0.00645
+[PASS] 2.2 Theorem 1: Quadratic z-Newton doubling N=7->14, (14,16) cross-cancellation split & frozen-cone neg ctrl — max_newton_err(n=8..14)=9.02e-08 vs frozen_cone_err(n=14)=1.189; (14,16) g8/cancel8: R_th=0.7493/0.1096, Adu=0.0656/0.0247, Sum=0.01840/0.00645
+
+--- PART 3: Theorem 2 — Tame Diagonal K_tilde vs Off-Diagonal (I - T)^{-1} Obstruction ---
+[PASS] 3.1 Theorem 2: Diagonal K_tilde is tame on analytic scale ||u||_{rho,s} (+ rho'=rho neg ctrl) — C_Ktilde=3.1789, max(emp_sup/tame_bound)=4.0130e-06 <= 1.0; neg ctrl (rho'=rho): ||Kt_(14,16)||=567.05
+[PASS] 3.2 Theorem 2: Off-diagonal (I - T_14)^{-1} lacks 99.4% cancellation on generic closed inputs (+ Neumann m! divergence) — 6 draws (13,16)->(14,16): rho_eff med=323.3 [min=293.8, max=332.4] (vs tangent 0.581), cancel8 med=0.862 (vs 0.00645), ||u_14|| med=98.6; (12,14): rho=78.5/c8=0.513; (10,12): rho=91.7/c8=0.430
+
+--- PART 4: Theorem 3 — Conditional Analytic-Scale Nash-Moser-Zehnder Convergence Scheme ---
+[PASS] 4.1 Theorem 3: Conditional analytic-scale Nash-Moser-Zehnder quadratic closure (+ above-threshold neg ctrl) — sig=0: eps_end=6.2e-188, sum_step=3.82e-15, rho_end=0.100195 (rho_inf=rho0/2=0.100000), neg_ctrl_div=2.5e+46 | sig=1: eps_end=5.9e-196, sum_step=4.77e-17, rho_end=0.100195 (rho_inf=rho0/2=0.100000), neg_ctrl_div=9.4e+38 | sig=4: eps_end=5.1e-220, sum_step=9.31e-23, rho_end=0.100195 (rho_inf=rho0/2=0.100000), neg_ctrl_div=9.2e+88
+
+--- PART 5: Theorem 4 — Elliptic BVP Interior Real-Analyticity vs 1D Slow Unstable Manifold ---
+[PASS] 5.1 Theorem 4: Phase 3 uniform ellipticity at eps=0.05 (Morrey-Nirenberg C^omega) vs 1D slow manifold spectrum — sigma_2(phi_C): sv in [1.000000, 1.000000], ||sigma^2 - I_14||_F=5.26e-15 (involution, eigs +/-1); sigma_2(phi_0.05) sv in [0.9643, 1.0429]; b=1 indicial spectrum: r_+(1,2)=lam1=2.178908 < r_+(1,3)=4.2621 < ... < r_+(1,50)=98.48
+
+==============================================================================================
+PHASE 7 COMPLETE: 10/10 CHECKS PASSED in 417.7s
+==============================================================================================

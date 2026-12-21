@@ -1,0 +1,70 @@
+================================================================================================
+SAM-3 FLAG-CONE PHASE 4: NONLINEAR PURE-POWER-LAW G2 SERIES (N=1..26) & RESONANCE ANALYSIS
+================================================================================================
+
+--- PART 1: Reachable SU(3) Irrep Cone & Exact Q(sqrt(129)) All-Branches Invertibility ---
+[PASS] 1.1 Exact Q(sqrt(129)) invertibility of all 4 branches of L_0(n*lam1+1) & Q_0(n*lam1) for all n>=2 (+ n=1 neg control) — sqrt(c_j+4)=2(j+1) integer:True, nonzero sqrt(129) coeff for n=2..500:True, neg_control(n=1,j=2) |Delta|=0.00e+00
+[PASS] 1.2 Resonant line j_res ~ 1.08945*n strictly penetrates reachable SU(3) cone j <= 2n (n=2..200) — (n=2,j=3<=4): gap=0.09573, |Delta|=1.495; (n=14,j=16<=28): gap=0.05991, |Delta|=4.071; (n=25,j=28<=50): gap=0.00505, |Delta|=0.585; (n=81,j=89<=162): gap=0.00199, |Delta|=0.717
+
+--- PART 2: Gelfand-Tsetlin SU(3) Harmonic Engine & Exact Power-Series Theta(phi) ---
+[PASS] 2.1 Gelfand-Tsetlin SU(3) harmonic engine (j=0..52): d_F^2=0, Delta_0=c_j I, exact L^2(S^2_++) quadrature — max||d^2||=4.54e-10 (max_rel=4.04e-14), max_rel||Delta_0-c_j I||=1.05e-14, L^2_orth(j=52)=2.14e-13
+[PASS] 2.2 Incremental Bryant/Hitchin power series Theta(phi) vs THETA_f & non-perturbative Theta (+ linear neg control) — O(eps^0)=0.00e+00, O(eps^1)=2.61e-16, O(eps^6) rem at eps=0.03=2.85e-11, linear-only err=4.78e-04
+[PASS] 2.3 Unique real U(2)xZ_3-invariant main mode eta_1 in V_{(2,2)} (tau=+1 by Phase 1 Check 4.2) — Z3_sv=7.07e-14, imag=4.36e-13, ||d eta1||=1.17e-15, ||d* b1||=1.17e-15, ||dTh'(eta1)||=7.71e-15
+[PASS] 2.4 Direct assembled spectrum integrality on j=1..4: Delta_F^(1) in Z and Delta_F^(2)|_{Omega^2_8 cap ker d*_F} = c_j I — max_int_err(Delta_F^1)=1.14e-13, max||Delta_F^2|_{8,coclosed} - c_j I||=1.44e-13
+
+--- PART 3: Exact 35-Component Nonlinear Pure-Power-Law Recursion (N = 1..26) ---
+  n  ||eta_n||_L2  ||eta_n||_C0  L2^(1/n)  C0^(1/n)   rel_d*b   rel_dTh dom_j j_res |u_res.rhs|  amp_res  E_res/L2
+  2  2.377459e+00  7.100584e+00   1.54190   2.66469  6.26e-14  3.86e-14     3     3     0.66593   6.2054  9.56e-01
+  3  2.909149e+00  3.816314e+00   1.42754   1.56272  1.03e-12  9.68e-14     4     4     0.11234   0.5040  6.78e-01
+  4  1.311141e+01  9.050070e+01   1.90288   3.08435  1.09e-12  6.22e-13     5     5     0.18044   1.8319  8.58e-01
+  5  2.108997e+01  3.483388e+01   1.83999   2.03423  3.47e-12  1.89e-12     6     6     0.45661   1.1100  7.96e-01
+  6  9.826587e+01  1.265207e+03   2.14816   3.28872  6.94e-12  3.76e-12     7     7     0.17150   0.9239  6.62e-01
+  7  1.558236e+02  3.760580e+02   2.05700   2.33289  1.26e-11  4.38e-12     8     8     0.18492   0.6649  7.72e-01
+  8  1.046829e+03  2.040765e+04   2.38498   3.45720  1.05e-11  3.04e-12    10    10     0.12103   3.2761  6.51e-01
+  9  1.249218e+03  5.629249e+03   2.20837   2.61046  2.88e-11  7.09e-12    10    11     0.05566   1.4636  1.89e-01
+ 10  8.122704e+03  2.506581e+05   2.46020   3.46664  1.77e-11  2.11e-12     9    12     0.03849   1.2345  1.38e-01
+ 11  1.099888e+04  1.591820e+05   2.33021   2.97098  1.02e-10  1.22e-11    11    13     0.04049   1.8154  3.64e-01
+ 12  7.980557e+04  3.200883e+06   2.56155   3.48422  1.36e-11  1.32e-12    11    14     0.00756   0.8897  9.03e-02
+ 13  1.076442e+05  3.274863e+06   2.43824   3.17080  2.76e-11  2.50e-12    13    15     0.00105   1.1260  3.30e-01
+ 14  7.945108e+05  3.978483e+07   2.63898   3.49009  5.17e-11  8.19e-13    13    16     0.00135   0.5735  8.09e-02
+ 15  1.217184e+06  5.624679e+07   2.54502   3.28604  5.15e-11  2.21e-12    15    17     0.02477   0.7795  2.54e-01
+ 16  7.899677e+06  4.798524e+08   2.69836   3.48794  2.80e-11  2.21e-12    11    18     0.02200   0.5454  7.22e-02
+ 17  1.515786e+07  8.705309e+08   2.64479   3.35637  2.13e-10  2.68e-11    17    19     0.00902   0.4160  1.50e-01
+ 18  7.480917e+07  5.362577e+09   2.73805   3.47153  3.40e-10  2.60e-11    13    20     0.05314   0.5026  9.94e-02
+ 19  1.918301e+08  1.276694e+10   2.72862   3.40329  4.16e-10  2.54e-11     9    21     0.03228   0.3613  8.62e-02
+ 20  6.795151e+08  5.612279e+10   2.76446   3.44712  4.43e-10  3.15e-11    15    23     0.02312   1.2870  8.41e-02
+ 21  2.331988e+09  1.781250e+11   2.79307   3.43359  3.40e-10  1.79e-11     9    24     0.01335   0.6176  5.01e-02
+ 22  6.361094e+09  5.169184e+11   2.79007   3.40744  4.79e-10  2.78e-11    17    25     0.01487   0.3723  3.38e-02
+ 23  2.668683e+10  2.334708e+12   2.83999   3.44945  2.69e-10  1.24e-11    11    26     0.01685   0.4682  2.89e-02
+ 24  8.158328e+10  3.521712e+12   2.84872   3.33259  2.62e-10  1.18e-11     7    27     0.00315   0.3363  2.61e-02
+ 25  2.809725e+11  2.831303e+13   2.87043   3.45207  2.48e-10  9.97e-12    11    28     0.00056   0.4025  2.18e-02
+ 26  1.363411e+12  4.101345e+13   2.92898   3.33867  1.63e-10  6.18e-12     7    29     0.00165   0.3349  1.24e-02
+[PASS] 3.1 Exact 35-component nonlinear recursion (N=1..26): real eta_n, automatic Coulomb gauge d*_0 b_n=0, d eta_n=0, dTheta=0 (+ neg control) — max_rel_Im=6.65e-13, max_rel||d*_0 b||=4.79e-10, max_rel||d eta||=3.11e-14, max_rel||dTheta||=3.15e-11; wrong-rate rel neg_ctrl=0.593
+[PASS] 3.2 Explicit L^2 vs C^0 empirical radii & geometric plateau through N=26 (zero factorial blow-up) — C0^(1/n) (n=14,18,22,25,26)=[3.4901, 3.4715, 3.4074, 3.4521, 3.3387] (R0_C0~0.2865..0.2995); L2^(1/n)=[2.639, 2.7381, 2.7901, 2.8704, 2.929]; 2-step ratio radii: n=14 (L2=0.3169, C0=0.2836), n=25 (L2=0.3082, C0=0.2872); C0/L2(n=14,25)=50.1, 100.8
+[PASS] 3.3 Sharp resonance crossing at (n=25, j=28, gap=0.00505): nonzero coupling, O(1) amp, dom_j << j_res, shrinking resonant fraction — n=14 (j_res=16): dom_j=13, |u.rhs|=0.00135, amp=0.5735, E_res/L2=0.081; n=25 (j_res=28): dom_j=11, |u.rhs|=0.00056, amp=0.4025, E_res/L2=0.022; n=26 (j_res=29): dom_j=7, amp=0.3349, E_res/L2=0.012
+[PASS] 3.4 Non-perturbative finite-eps algebraic G2 truncation error decays geometrically (N=14 & N=26) — alg_err(0.05,N=14)=3.11e-14, alg_err(0.10,N=26)=6.70e-15; R0_L2(12->14)=[0.3157, 0.3195, 0.3187, 0.3141]; R0_L2(20->26)=[0.2659, 0.2638, 0.2638]; R0_L2(24->26)=[0.271, 0.2671, 0.2653]
+
+--- Direct Differentiated Torsion Residual ||dTheta(phi_N(eps))||_L2 at r = 1 ---
+  eps   N    alg_err_L2  ||dTheta||_L2  dTh/alg_ratio
+ 0.05   1     9.043e-04      5.892e-03           6.52
+ 0.05  14     3.114e-14      1.957e-11         628.61
+ 0.05  20     1.426e-15      1.957e-11       13719.25
+ 0.05  26     1.426e-15      1.957e-11       13719.23
+ 0.10   1     3.612e-03      2.378e-02           6.58
+ 0.10  14     1.141e-09      1.376e-08          12.06
+ 0.10  20     2.480e-12      8.633e-11          34.82
+ 0.10  26     6.701e-15      1.964e-11        2930.10
+ 0.15   1     8.133e-03      5.413e-02           6.65
+ 0.15  14     6.290e-07      6.693e-06          10.64
+ 0.15  20     1.219e-08      4.002e-07          32.82
+ 0.15  26     3.931e-10      1.621e-08          41.24
+ 0.20   1     1.450e-02      9.762e-02           6.73
+ 0.20  14     5.791e-05      7.210e-04          12.45
+ 0.20  20     5.216e-06      1.553e-04          29.77
+ 0.20  26     9.896e-07      4.342e-05          43.88
+[PASS] 3.5 Direct differentiated torsion residual ||dTheta(phi_N(eps))||_L2 decays geometrically (+ linear & perturbed neg controls) — ||dTheta||_L2(eps=0.10, N=1->14->26)=2.38e-02->1.38e-08->1.96e-11; (eps=0.15, N=26)=1.62e-08; (eps=0.20, N=26)=4.34e-05; neg_ctrl(+1% eta_2, eps=0.10)=2.97e-04
+
+================================================================================================
+SUMMARY: 11/11 CHECKS PASSED in 252.17s
+ALL FLAG-CONE PHASE 4 CONVERGENCE CHECKS PASSED: True
+================================================================================================

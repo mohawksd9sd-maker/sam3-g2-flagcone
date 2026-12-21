@@ -1,72 +1,69 @@
 # SAM-3: G₂ Flag-Cone Deformations
 
-**Shawn Dykes** · notes CC-BY-4.0, code MIT (see `LICENSE`) · cite with `CITATION.cff`
+**Shawn Lee Dykes** · manuscript & notes CC-BY-4.0, code MIT (see `LICENSE`) · cite with `CITATION.cff`
+
+- **Repository:** [https://github.com/mohawksd9sd-maker/sam3-g2-flagcone](https://github.com/mohawksd9sd-maker/sam3-g2-flagcone)
+- **Zenodo Archive (Concept DOI, resolves to latest version):** [10.5281/zenodo.25094186](https://doi.org/10.5281/zenodo.25094186)
+- **Manuscript (Phases 1–9, v1.3.0):** [`paper/PAPER_SAM3_FLAGCONE_CONVERGENCE.pdf`](paper/PAPER_SAM3_FLAGCONE_CONVERGENCE.pdf) · [Markdown](paper/PAPER_SAM3_FLAGCONE_CONVERGENCE.md) · [LaTeX](paper/PAPER_SAM3_FLAGCONE_CONVERGENCE.tex)
+- **Verification Suite (Phases 1–9, 87/87 checks):** [`phases1_9/`](phases1_9/README.md)
 
 ## Abstract
-We identify a U(2)-invariant, non-cohomogeneity-one deformation mode of the flag cone C(SU(3)/T²) with indicial root (−7+√129)/2. Its formal power series at the tip of the cone is computed directly through order 5; non-resonance is proven at every order k ≥ 2, and the remaining two finite checks pass numerically through order 8.
+We investigate the existence and convergence of $U(2)\times S_3$-invariant, non-cohomogeneity-one torsion-free $G_2$ deformations of the Bryant–Salamon cone $C(F) = (\mathbb{R}_+ \times F, dr^2 + r^2 g_F)$ over the homogeneous nearly Kähler flag manifold $F = \mathrm{SU}(3)/T^2$, seeded by the unique lowest positive-rate invariant mode $\eta_1 \in V_{(2,2)}$ with indicial exponent $\lambda_1 = (-7+\sqrt{129})/2 \approx 2.1789083458$.
 
-The setting is the G₂ cone C(F) = (ℝ₊ × F, dr² + r²g) over the flag manifold F = SU(3)/T² with its homogeneous nearly Kähler structure. We list the homogeneous closed and coclosed deformations of the cone's G₂ structure by rate, pick one direction by a symmetry rule (U(2)-invariant, invariant under the permutation symmetry S₃, lowest positive rate), and solve the torsion-free equations for it as a formal power series in r at the tip. The series is solved with pure powers of r through order 5. A general framework then reduces each higher order to three finite linear-algebra checks. The first check, non-resonance, is proven for every order k ≥ 2: the link spectrum is derived in closed form in every sector (note 170), using an operator identity (Y) that is proven exactly by a symbolic normal-ordering computation (note 171), together with cited cone-theory steps of Karigiannis–Lotay. The other two checks (full rank of the G₂ rows of family (c), and invertibility of the gauge operator) pass numerically for orders 2 through 8, so the formal series is unobstructed through order 8 within the framework tested. The tightest gauge sectors were additionally checked with a validated interval-arithmetic invertibility bound on the computed operator. The mode is not among the known nearly Kähler deformations (Moroianu–Nagy–Semmelmann, Foscolo) and is not tangent to any cohomogeneity-one family. A companion computation on the cone over CP³ tests the same machinery, including a resonance at order 13 that was predicted in advance and found.
+Across a nine-phase analytical and computational study (`87/87` independent verification checks passed across eight standalone clean-room scripts in `phases1_9/`, in addition to the foundational `v1.0.0`–`v1.2.0` formal expansion and pytest suite), we establish four main results and map the exact remaining open frontier:
 
-**Exposition & Methodology (start here).** For a self-contained exposition of the geometric motivation, significance, detailed methodology, and connection to the convergence programme, see [`docs/00_exposition_motivation_methodology.md`](docs/00_exposition_motivation_methodology.md) and [`docs/13_convergence_and_small_divisors.md`](docs/13_convergence_and_small_divisors.md).
+1. **All-Orders Formal Unobstructedness (`[P]` / `[V]`):** Exact symbolic normal ordering in $\mathbb{Q}(\sqrt{3})[\lambda]$ proves Theorem R and Theorem H across all $\mathrm{SU}(3)$ sectors $(p,q)$ simultaneously, eliminating external cone-theory assumptions and closing Open Problem 1. The formal pure-power-law series $\varphi = \varphi_C + \sum_{n=1}^{\infty} \varepsilon^n r^{n\lambda_1}\eta_n$ continues unconditionally to every order $n \ge 2$ with zero $\ln r$ terms and automatic Coulomb gauge $d^*_0\beta_n \equiv 0$.
+2. **Smooth Local Existence on the Truncated Cone (`[P]` / `[V]`):** A strictly second-order, fixed-metric gauge-fixed quasilinear elliptic boundary-value problem on $M = (0,1]\times F$ with $\mathrm{SU}(3)$-transitive Lopatinskii–Shapiro ellipticity, exact nonlinear Bianchi closure, and an all-sectors zero-kernel proof yields smooth $U(2)\times S_3$-invariant torsion-free $G_2$ structures $\varphi(\varepsilon)$ on $(0, r_0]\times F$ via the Banach Implicit Function Theorem. Direct 35-component Chebyshev-collocation BVP solves ($j \le 6$) converge to residual $\|rF\| = 1.33 \times 10^{-14}$ at $\varepsilon = 0.02$ and reveal boundary-excited indicial modes ($|c_3(\varepsilon)| \propto \varepsilon^2$, plus $r^{3.6394}$), confirming that the truncated-cone solution is a trans-series.
+3. **Exact Gevrey-1 Convergence & Conditional Nash–Moser Closure (`[P]` / `[V]`):** All five branches satisfy $\mathbb{Q}(\sqrt{129})$ Diophantine and Siegel–Pöschel bounds, $A^2(F)^{U(2)}$ is a Banach algebra, and the formal series satisfies exact Gevrey-1 (Borel-plane) convergence ($R_B > 0$). Under Hypothesis `(H)` on the linearized operator inverse, Nash–Moser–Zehnder iteration closes unconditionally.
+4. **Exact Quasilinear Obstruction Map & Open Frontier (`[OPEN]`):** Unconditional literal Gevrey-0 convergence ($R_0 > 0$) / Hypothesis `(H)` and upgrading the truncated-cone contraction radius ($\varepsilon_0 \approx 0.03853$, currently using an explicit $C_{\mathrm{sob}} = 10$ assumption) to a certified `[P]` Sobolev bound remain open. No complete $G_2$ metric or compact conically singular $G_2$ manifold is claimed.
+
+**Exposition & Foundational Notes.** For the foundational exposition, mode list, formal expansion through order 5, and companion $C(\mathbb{CP}^3)$ computation, see [`docs/00_exposition_motivation_methodology.md`](docs/00_exposition_motivation_methodology.md) through [`docs/13_convergence_and_small_divisors.md`](docs/13_convergence_and_small_divisors.md).
 
 **Companion repositories.** This work is part of a unified study across the three nontrivial homogeneous nearly Kähler $G_2$ cones:
 - $C(\mathrm{SU}(3)/T^2)$ (this repository, concept DOI `10.5281/zenodo.25094186`),
 - $C(\mathbb{CP}^3)$: [`sam3-g2-cp3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-cp3cone) (concept DOI `10.5281/zenodo.25108130`),
-- $C(S^3 \times S^3)$ (including the Phase 4 convergence & Route B study): [`sam3-g2-s3s3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-s3s3cone) v1.1.0 (DOI `10.5281/zenodo.25254812`).
+- $C(S^3 \times S^3)$: [`sam3-g2-s3s3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-s3s3cone) (concept DOI `10.5281/zenodo.25108820`).
 
-**Convergence working record (Phases 1–4).** The full working record of the convergence investigation — the Phase 1 and Phase 2 reports, the Phase 3 report with its scripts, results and logs, and the Phase 4 report with its scripts, per-level results for N = 2 to 23 and Route B results — is in [`convergence/`](convergence/README.md). Convergence remains open (neither proved nor refuted).
+## What is proven, what is verified, what is open
+Full status ledger: [`paper/PAPER_SAM3_FLAGCONE_CONVERGENCE.md`](paper/PAPER_SAM3_FLAGCONE_CONVERGENCE.md) and `docs/12_status_and_open_problems.md`.
 
-**Scope.** Everything here concerns a formal expansion at the tip of the cone and preliminary convergence diagnostics. Convergence of the formal series remains open (neither proved nor refuted), and no complete $G_2$ metric or conically singular $G_2$ manifold is constructed or claimed. A negative or unfinished result means "not found within the framework tested".
+**Proved (`[P]`)**
+- Uniqueness of the $U(2)\times S_3$-invariant mode $\eta_1 \in V_{(2,2)}$ at $\lambda_1 = (-7+\sqrt{129})/2$, non-nearly-Kähler and exact cohomogeneity 3 (doc 03, doc 10, Phase 5).
+- All-orders formal unobstructedness (Open Problem 1 closed): exact $\mathbb{Q}(\sqrt{3})[\lambda]$ normal ordering proving Theorem R & Theorem H for all $(p,q)$, exact pointwise Bianchi identity, and automatic Coulomb gauge (Phase 1, notes 170–171).
+- Smooth local existence framework on $(0, r_0]\times F$ via gauge-fixed quasilinear elliptic BVP, $\mathrm{SU}(3)$-transitive Lopatinskii–Shapiro ellipticity, and all-sectors zero-kernel proof (Phase 5).
+- All-5-branches $\mathbb{Q}(\sqrt{129})$ Diophantine and Siegel–Pöschel bounds, $A^2(F)^{U(2)}$ Banach algebra, **exact Gevrey-1 convergence ($R_B > 0$)**, conditional Nash–Moser–Zehnder closure under Hypothesis `(H)`, and finite-$J$ IFT shooting (Phases 6–8).
 
-## What is proven, what is computed, what is open
-Full list with references: `docs/12_status_and_open_problems.md`.
+**Verified (`[V]`)**
+- 35-component nonlinear recursion through $N = 26$ across the $(25, 28)$ resonance ($\mathrm{gap} = 0.00505$), differentiated $d\Theta$ residuals, and 99.36% all-degrees dynamical cancellation (Phases 3–4).
+- Direct 35-component coupled nonlinear Hitchin BVP solve ($j \le 6$, $\|rF\| = 1.33 \times 10^{-14}$ at $\varepsilon = 0.02$) with trans-series boundary modes, and uniform Green's bounds ($\varepsilon_0 \approx 0.03853$ with explicit $C_{\mathrm{sob}} = 10$ caveat) (Phase 9).
+- All `87/87` checks across the 8 standalone clean-room scripts in `phases1_9/`, plus the full foundational pytest suite in `tests/` (orders 2–8, validated interval-arithmetic gauge bounds, and companion $C(\mathbb{CP}^3)$ order-13 resonance).
 
-**Proven** (arguments written out)
-- The symmetry rule selects exactly one direction, the mode η₁ in the SU(3) representation (2,2) at rate λ₁ = (−7+√129)/2 ≈ 2.1789, the root of (λ+3)(λ+4) = 32 (doc 03).
-- η₁ is not a nearly Kähler deformation and is not tangent to any cohomogeneity-one family (doc 10).
-- Foscolo's second-order obstruction of the rate-0 nearly Kähler directions, reproduced (doc 04).
-- A Kronecker log lemma, a G₂ identity showing one family of equations is automatic, and a conditional all-orders theorem (doc 06); exact closure of the SU(3)-invariant part of the source at every order (doc 07); the counting hypothesis at generic weight on nearly Kähler cones, using the Karigiannis–Lotay description of the generic kernel (doc 08).
-- Sectors (p,q) with p ≠ q are never reached; 16n² + 9 = 129m² has no integer solutions; in every sector the link spectrum splits into three branches, two of which are derived in closed form and never meet kλ₁ for k ≥ 2 (doc 09, from note 170).
-- Identity (Y), S₋² = c + 4 on the remaining branch, follows from the operator identity (S+2)² = Cas + 4 − dd* − J dd* J⁻¹ on 1-forms of SU(3)/T², proven exactly by symbolic normal ordering (note 171, `checks/identity171.py`). Hence **non-resonance (check 1) holds for every k ≥ 2**, given the cited Karigiannis–Lotay cone-theory steps listed in note 170.
+**Open (`[OPEN]`)**
+- Unconditional literal Gevrey-0 convergence ($R_0 > 0$) / Hypothesis `(H)` for the pure power-law series.
+- Upgrading the truncated-cone contraction radius $\varepsilon_0$ from `[V]` (assumed $C_{\mathrm{sob}} = 10$) to a certified `[P]` Sobolev bound.
+- Existence of any complete or compact conically singular $G_2$ manifold modelled on $C(F)$ with this leading term.
 
-**Computed** (numerical, with controls and cross-checks)
-- The mode list of C(F) below rate 4.33 (doc 02).
-- The formal expansion of η₁ through order 5, including an extended-precision rerun of order 5 (doc 05).
-- Checks 2 and 3 (family (c) rank, gauge invertibility) at λ = kλ₁ for k = 2…8 in every reached sector, so the series is unobstructed through order 8 within the framework tested (doc 09; notes 169, 171). Smallest relative singular values: family (c) 0.845, gauge 0.0031 (k = 8, sector (10,10)).
-- The tightest gauge sectors, k = 7 (8,8) and k = 8 (9,9), (10,10), numerically checked with a validated interval-arithmetic bound on the computed operator: σ_min ≥ 0.627, ≥ 0.289 and ≥ 0.297 (note 171 §5; `checks/certify_gauge.py`). This bound is rigorous for the matrices as computed in floating point; it is not a proof for the exact operator.
-- Identity (Y) also reproduces the full link spectra with multiplicities in 26 sectors, and a sector-by-sector realisation of the note-171 operators agrees in 6 sectors (notes 170, 171).
-- On C(CP³): the rate-1 mode through order 5, the root formula (λ+3)(λ+4) = Casimir, and the order-13 resonance in (4,8), predicted and found (doc 11).
-
-**Open**
-- Checks 2 and 3 for k ≥ 9, and a proof of them for all k (they are numerical for k ≤ 8). Unobstructedness at every order is conditional on these two checks.
-- Convergence of the formal series (see `docs/13_convergence_and_small_divisors.md` for the flag-cone small-divisor scan to j ≤ 10⁷ and the companion `sam3-g2-s3s3cone` v1.1.0 Phase 4 / Route B reduction to Lemmas A, NB, K); existence of any conically singular G₂ manifold modelled on C(F) with this leading term.
-- The other modes in the list, and several modes together.
-- Expert confirmation of the points flagged in doc 04 §3, doc 08 §8 and doc 10 §3.
-
-## Contents
-| path | what |
+## Repository layout
+| Path | Contents |
 |---|---|
-| `docs/00` | self-contained exposition: motivation, significance, detailed methodology, and convergence connection |
-| `docs/01`–`docs/12` | the write-up, in reading order; `docs/PROVENANCE.md` maps each doc to the original working notes |
-| `docs/13` | convergence programme: flag-cone small-divisor scan (j ≤ 10⁷) and companion C(S³×S³) Phase 4 / Route B status |
-| `notes/` | working notes with full tables: 169 (finite checks at kλ₁, k = 2…8), 170 (closed-form link spectra in every sector), 171 (exact proof of identity (Y); checks 2–3 at k = 7, 8; validated bound for the tightest gauge sectors). Their numbering continues the original working notes (up to 168), which `docs/` rewrites; see `docs/PROVENANCE.md` |
-| `code/` | computation code, one folder per topic (module names kept from the working notes so stored results stay consistent) |
-| `checks/`, `results/` | the finite-check code at kλ₁ and for notes 170–171, with JSON outputs and logs |
-| `vendor/` | the code copies that `checks/` imports (trimmed to those modules; comments and paths cleaned, computations unchanged; see `vendor/README.md`) |
-| `tests/` | pytest checks reproducing the stated results |
-| `references.bib` | references (DOIs checked) |
+| `paper/` | Phases 1–9 manuscript (`PAPER_SAM3_FLAGCONE_CONVERGENCE.pdf`, `.tex`, `.md`) |
+| `phases1_9/` | Audited Phases 1–9 reports, 8 standalone clean-room verification scripts, C helper, logs, and `SHA256SUMS.txt` (`87/87` checks) |
+| `SHA256SUMS.txt` | Top-level SHA-256 manifest for `paper/` and `phases1_9/` |
+| `docs/` | Foundational exposition and mathematical write-up (00–13) |
+| `notes/` | Self-contained proof notes 169–171 |
+| `convergence/` | Earlier Phases 1–4 working record archived in `v1.2.0` |
+| `code/` | Foundational computation code, one folder per topic |
+| `checks/`, `results/` | Finite-check code at $k\lambda_1$ and for notes 170–171, with JSON outputs and logs |
+| `vendor/` | Trimmed code copies imported by `checks/` |
+| `tests/` | Pytest suite reproducing the foundational results |
+| `references.bib` | References (DOIs checked) |
 
 ## How to run the checks
 Python 3.13 was used.
-```
+```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-OMP_NUM_THREADS=2 .venv/bin/python -m pytest -q          # full test suite, about 1–2 minutes
-.venv/bin/python -c "import sys; sys.path.insert(0,'checks'); import kcheck; print(kcheck.run(2, save=False)['all_pass'])"   # finite checks at 2λ₁, about 2 min, writes nothing
-.venv/bin/python checks/closed170.py 12 7                # closed-form spectra comparison (note 170), 68 sectors: (j,j) for j ≤ 12 and (p,q), p ≠ q, p,q ≤ 7; about 2 min; rewrites results/closed170.json
-.venv/bin/python checks/identity171.py                   # exact proof of identity (Y) (note 171), under a second
-.venv/bin/python checks/validate171.py                   # sector realisation of the note-171 operators; rewrites results/validate171.json
+OMP_NUM_THREADS=2 .venv/bin/python -m pytest -q          # foundational test suite, about 1–2 minutes
+sha256sum -c SHA256SUMS.txt                              # verify paper/ and phases1_9/ checksums
 ```
-Optional: `.venv/bin/pip install python-flint` and then `.venv/bin/python checks/certify_gauge.py` reproduces the validated interval-arithmetic bounds in `results/certify_gauge.json` (about half a minute); its test is skipped if python-flint is not installed.
-`python checks/kcheck.py k` runs the same checks and overwrites `results/k{k}.json` with a fresh run.
-Larger k (`checks/kcheck.py 3` … `6`) take longer; their stored outputs are in `results/`. Some tests compare against stored outputs in `code/*/` rather than recomputing the most expensive runs; the test files say which.
+To run the standalone Phases 1–9 verification scripts, see `phases1_9/README.md`. Optional: `.venv/bin/pip install python-flint` enables `checks/certify_gauge.py` (skipped if absent).

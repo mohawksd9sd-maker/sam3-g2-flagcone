@@ -1,0 +1,29 @@
+==============================================================================
+SAM-3 FLAG-CONE C(SU(3)/T^2) CONVERGENCE — STANDALONE VERIFICATION
+==============================================================================
+
+--- PART 1: Exact Q(sqrt(3))[lam] Operator Identities (Theorem R, Theorem H, Bianchi) ---
+[PASS] 1.1 Exact (I0)-(I3) including Identity (Y) on SU(3)/T^2 — 4/4 exact in Q(sqrt(3))
+[PASS] 1.2 Exact E0-E5 (Theorem R on C(SU(3)/T^2), symbolic lam) — 15/15 identities + controls pass across all SU(3) sectors
+[PASS] 1.3 Exact E6a-c (Theorem H — all-orders unobstructedness, closes Open Problem 1) — 3/3 identities + 3/3 controls pass for all SU(3) sectors and all lam > 0
+[PASS] 1.4 Exact Pointwise G2 Bianchi Identity B0 D4 Theta' = -K_B D3 — B0 B0^T = 3 I_7 (||B0||=sqrt(3)), K_B K_B^T = 4 I_7 (||K_B||=2)
+
+--- PART 2: Exact Q(sqrt(129)) Diophantine Bounds & Siegel-Bryuno Separation ---
+[PASS] 2.1 Lemma 4A homogeneous linear Diophantine bound — |n*lam1 - 2m| >= 0.161841/n; min(n*val)=0.176090 at n=33179, m=36147
+[PASS] 2.2 Lemma 4B all-(N,j) norm bound (128 | U^2 - 129 V^2) — |Delta(N,j)| >= 0.012102/N^3; min(N^3|Delta|)=0.7658 at N=2, j=3
+[PASS] 2.3 Theorem 4C Nonlinear Siegel-Bryuno Separation (N<=100,000) — C_sep=0.031430; d=1e-02: gap=56>=0.15, d=1e-03: gap=313>=0.31, d=1e-04: gap=5936>=0.68
+
+--- PART 3: Semilinear Convergence (W_noN) vs Quasilinear Positive-Majorant Blow-up (W_cap) ---
+[PASS] 3.1 [Toy-majorant diagnostic] Semilinear majorant W_noN (exact small divisors) converges geometrically — W_noN[30]^(1/30)=0.6245, W_noN[60]^(1/60)=0.6445 (bounded -> R > 0)
+[PASS] 3.2 [Toy-majorant diagnostic] Quasilinear capped majorant W_cap (|Delta|>=1) blows up factorially — W_cap[30]^(1/30)=63.5036, W_cap[60]^(1/60)=116.7665 (ratio=1.839 ~ 2 -> R = 0)
+
+--- PART 4: 3D Quotient Geometry on U(2)\SU(3)/T^2 & Cotton-Tensor Obstruction ---
+[PASS] 4.1 Unperturbed 2D quotient metric g_{Delta_2} == round S^2_{++} (da^2 + sin^2(a) db^2, K=1) — max Frobenius error = 3.33e-16 -> 3D cone quotient is flat R^3_{++}
+[PASS] 4.2 Unique U(2) x S_3 main mode eta_1 in V_{(2,2)} recovered (Z_3 + S_3 transposition tau) — n1=12, n2=27, g'=3, dim(Z_3-inv)=1, tau_eig=+1.000000
+[PASS] 4.3 Control: pure conformal + 3D diffeomorphism has C'(h_ctrl) == 0 — ||C'(h_ctrl)||_F = 2.28e-09
+[PASS] 4.4 Obstruction: Flag-Cone main mode eta_1 has strictly NONZERO 3D Cotton tensor — ||C'(h_3D(eta_1))||_F = 4.929434 (FD rel diff = 1.88e-05) -> 2D isothermal conjugation obstructed in 3D
+
+==============================================================================
+SUMMARY: 13/13 CHECKS PASSED in 18.46s
+ALL FLAG-CONE CONVERGENCE VERIFICATION CHECKS PASSED: True
+==============================================================================
