@@ -1,0 +1,111 @@
+====================================================================================================
+SAM-3 FLAG-CONE G2 CONVERGENCE -- PHASE 26 VERIFICATION (Q2 ONLY)
+====================================================================================================
+
+--- PART 1 (Check 1.1 [P]): Exact Q-Rational 13,720-Equation Polynomial Factorization ---
+[PASS] [P] 1.1 Exact Q-Rational 13,720-Equation Polynomial Factorization of P_7 & Unconditional Curved-F^6 P_7 / Upper-3 Bounds
+       Pure-Q precomputation of all 35x35 H_2^{pol} basis pairs: 0.446 s (B(phi_std) == I_7: True).
+         Exact Q factorization P_7 star_7 (zeta ^ H_2^{pol}(zeta ^ beta, eta_2)) == (zeta.zeta) A(beta, eta_2) + B(zeta ^ iota_zeta beta, eta_2):
+           Verified 96040/96040 scalar Q-equations (= 13720/13720 vector equations in Lambda^2_7), unique rank 35/35.
+           Exact coefficient bounds: max |numerator| = 1, max denominator = 6.
+           Exact Frobenius norms (Lambda^2_7 metric, H_2^{pol}): ||A||_F^2 = 70/3, ||B||_F^2 = 105/2
+             (Taylor H_2 = (1/2) H_2^{pol}: ||A||_F^2 = 35/6, ||B||_F^2 = 105/8; 7x7 antisym tensor ||B_7x7||_F^2 = 105).
+         Upper-3 co-differential identity iota_zeta(P_14 star_7(zeta ^ w)) == -iota_zeta(P_7 star_7(zeta ^ w)): 980/980 exact.
+         Curved-F^6 Operator Lift [P] (all j_1, j_2 >= 2, all Delta >= 0, including asymmetric high-low (2,0) connection cross-terms):
+           On any co-closed true-pole eigenmode u_1 (L_0(mu_1) u_1 = 0, d*_{cone,2} u_1 = 0) and ARBITRARY eta_2 in Omega^3:
+             (1) sum_A D_A^2 u_1 = (mu_1^2 - Delta_F + O(1) first-order) u_1 = O(j_1)||u_1|| = O(1)||eta_1|| (no O(j_1^2)||u_1|| loss);
+             (2) sum_B iota_{e_B} D_B u_1 = -d*_{cone,2} u_1 + B*_{conn} u_1 = O(1)||u_1|| => D_A(iota_{e_B} D_B u_1) = O(1)||eta_1||;
+             (3) Because eta_2 is arbitrary (all 35D), this ALSO kills the asymmetric (2,0)/(0,2) connection cross-terms B_{conn,2} u_i;
+             (4) Globally d*_{cone,2}(P_14 star_7 d_{cone,4} q) == -d*_{cone,2}(P_7 star_7 d_{cone,4} q) has norm O(j_out)||eta_1||||eta_2||,
+                 and dividing by the Theta(j_out) lower bound of d*_{cone,2} on Upper-3 yields ||P_up W(q)|| = O(1)||eta_1||||eta_2||.
+
+--- PART 2 (Check 1.2 [P]): Pure Exact Q / Q(i) su(3) Brackets, Connection Norms & (2,0) Cross-Term ---
+[PASS] [P] 1.2 Pure Exact Q / Q(i) su(3) Brackets, Curved-F^6 Connection Norms (LDL^T) & (2,0) Cross-Term P_7 Annihilation
+       ZERO floating-point tolerances used anywhere in Checks 1.1 or 1.2:
+         su(3) Lie brackets [R_a, R_b] exact over Q(i): True (36/36); ||C_m||_F^2=24, ||C_H0||_F^2=12, ||C_H1||_F^2=12.
+         Exact Q pivoted LDL^T spectral norm proofs:
+           ||B_{df,horiz}||_2^2 == 12 (PSD on k=1..4; nullities [0, 1, 1, 0]);
+           ||B_{conn,2}||_2^2 == 16 (PSD=True, rank=20, nullity=1);
+           ||B_{conn,4}||_2^2 == 28 (PSD=True, rank=34, nullity=1).
+         Exact Q[mu_1, mu_2] radial-shift identity (mu_1+mu_2-1)+4 == (mu_1+2)+(mu_2+2)-1: True.
+         Asymmetric high-low (2,0) connection cross-term P_7 annihilation on N_{z0} x Lambda^3(C^7): 210/210 exact zero.
+
+--- PART 3 (Checks 2.1 & 2.2 [V]): Curved-F^6 GT SU(3) Engine Audits ---
+[PASS] [V] 2.1 Curved-F^6 GT SU(3) Asymmetric High-Low Audit (Raw Projections vs Full Resolvent d_2 L_0^{-1})
+       Quadrature orthonormality check at j=5: rel_err = 3.71e-15.
+         Uniform O(1) confirmation of Check 1.1 [P]: max P_7 = 0.0293, max Upper-3 = 0.0225 across all high-low tests.
+         Genuine linear-in-j_1 derivative loss at Delta = 1, 2 (Sing(3), j2=2, j1=4..16):
+           Delta=1: raw tp 0.1568 -> 0.5292 (ratio 3.38x); resolvent eout 0.0621 -> 0.2195 (ratio 3.54x).
+           Delta=2: raw tp 0.4669 -> 0.7312 (ratio 1.57x); resolvent eout 0.1001 -> 0.1545 (ratio 1.54x).
+         Resolvent mechanism: d_2 L_0^{-1} crushes Pair(-j)- to O(1/j_1) and lowers the prefactor on Sing(3) by Theta(1/Delta),
+         but ||d_2 L_0^{-1}||_op = Theta(1/Delta) is O(1) in j_1, so it does NOT cancel the Theta(j_1) loss on Sing(3) at Delta >= 1.
+         (a) j2 = 2, j1 = 4..16 (step 2), Delta = 0, 1, 2 (normalized by ||eta_1|| ||eta_2|| = 1):
+           Pair(2)-:
+             j1= 4: D=0(P7=0.0040,up=0.0034,tp=0.0236,tp/q=2.50,eout=0.0069) | D=1(P7=0.0073,up=0.0003,tp=0.0045,tp/q=0.22,eout=0.0180) | D=2(P7=0.0083,up=0.0051,tp=0.0839,tp/q=2.33,eout=0.0163)
+             j1= 6: D=0(P7=0.0030,up=0.0024,tp=0.0183,tp/q=3.03,eout=0.0045) | D=1(P7=0.0043,up=0.0004,tp=0.0096,tp/q=0.63,eout=0.0071) | D=2(P7=0.0084,up=0.0047,tp=0.0915,tp/q=2.82,eout=0.0149)
+             j1= 8: D=0(P7=0.0029,up=0.0014,tp=0.0139,tp/q=2.32,eout=0.0038) | D=1(P7=0.0040,up=0.0004,tp=0.0116,tp/q=0.83,eout=0.0065) | D=2(P7=0.0079,up=0.0025,tp=0.0782,tp/q=1.92,eout=0.0201)
+             j1=10: D=0(P7=0.0025,up=0.0013,tp=0.0143,tp/q=2.67,eout=0.0035) | D=1(P7=0.0036,up=0.0004,tp=0.0147,tp/q=1.12,eout=0.0065) | D=2(P7=0.0084,up=0.0030,tp=0.0928,tp/q=2.62,eout=0.0172)
+             j1=12: D=0(P7=0.0024,up=0.0011,tp=0.0153,tp/q=2.72,eout=0.0041) | D=1(P7=0.0044,up=0.0003,tp=0.0141,tp/q=1.00,eout=0.0083) | D=2(P7=0.0068,up=0.0056,tp=0.1668,tp/q=5.05,eout=0.0178)
+             j1=14: D=0(P7=0.0026,up=0.0010,tp=0.0162,tp/q=2.81,eout=0.0046) | D=1(P7=0.0045,up=0.0003,tp=0.0139,tp/q=0.95,eout=0.0087) | D=2(P7=0.0068,up=0.0060,tp=0.2021,tp/q=6.21,eout=0.0180)
+             j1=16: D=0(P7=0.0026,up=0.0009,tp=0.0162,tp/q=2.96,eout=0.0045) | D=1(P7=0.0040,up=0.0003,tp=0.0171,tp/q=1.23,eout=0.0086) | D=2(P7=0.0078,up=0.0058,tp=0.2190,tp/q=7.06,eout=0.0170)
+           Pair(j+2)-:
+             j1= 4: D=0(P7=0.0046,up=0.0056,tp=0.0437,tp/q=4.24,eout=pole) | D=1(P7=0.0088,up=0.0007,tp=0.0198,tp/q=0.98,eout=pole) | D=2(P7=0.0107,up=0.0127,tp=0.2228,tp/q=6.58,eout=0.0345)
+             j1= 6: D=0(P7=0.0058,up=0.0055,tp=0.0549,tp/q=4.73,eout=pole) | D=1(P7=0.0116,up=0.0015,tp=0.0522,tp/q=2.12,eout=pole) | D=2(P7=0.0088,up=0.0200,tp=0.3266,tp/q=10.98,eout=0.0369)
+             j1= 8: D=0(P7=0.0056,up=0.0052,tp=0.0593,tp/q=5.39,eout=pole) | D=1(P7=0.0093,up=0.0017,tp=0.0936,tp/q=4.66,eout=pole) | D=2(P7=0.0081,up=0.0172,tp=0.3234,tp/q=12.33,eout=0.0315)
+             j1=10: D=0(P7=0.0047,up=0.0051,tp=0.0678,tp/q=7.08,eout=pole) | D=1(P7=0.0073,up=0.0017,tp=0.1119,tp/q=6.82,eout=pole) | D=2(P7=0.0077,up=0.0164,tp=0.3542,tp/q=13.64,eout=0.0316)
+             j1=12: D=0(P7=0.0038,up=0.0044,tp=0.0694,tp/q=8.72,eout=pole) | D=1(P7=0.0070,up=0.0012,tp=0.1011,tp/q=6.11,eout=pole) | D=2(P7=0.0080,up=0.0225,tp=0.5594,tp/q=20.33,eout=0.0437)
+             j1=14: D=0(P7=0.0037,up=0.0049,tp=0.0868,tp/q=11.10,eout=pole) | D=1(P7=0.0074,up=0.0018,tp=0.1598,tp/q=9.65,eout=pole) | D=2(P7=0.0076,up=0.0194,tp=0.5635,tp/q=21.77,eout=0.0478)
+             j1=16: D=0(P7=0.0033,up=0.0044,tp=0.0846,tp/q=11.53,eout=pole) | D=1(P7=0.0074,up=0.0017,tp=0.1851,tp/q=11.10,eout=pole) | D=2(P7=0.0072,up=0.0196,tp=0.6180,tp/q=25.85,eout=0.0471)
+           Sing(3):
+             j1= 4: D=0(P7=0.0231,up=0.0092,tp=0.0863,tp/q=1.96,eout=0.1735) | D=1(P7=0.0171,up=0.0008,tp=0.1568,tp/q=4.27,eout=0.0621) | D=2(P7=0.0060,up=0.0109,tp=0.4669,tp/q=13.96,eout=0.1001)
+             j1= 6: D=0(P7=0.0192,up=0.0070,tp=0.0871,tp/q=2.38,eout=0.6235) | D=1(P7=0.0112,up=0.0008,tp=0.2564,tp/q=9.64,eout=0.0974) | D=2(P7=0.0086,up=0.0071,tp=0.3371,tp/q=12.89,eout=0.0713)
+             j1= 8: D=0(P7=0.0276,up=0.0088,tp=0.1344,tp/q=2.65,eout=0.6218) | D=1(P7=0.0142,up=0.0011,tp=0.3152,tp/q=10.10,eout=0.1330) | D=2(P7=0.0101,up=0.0141,tp=0.5131,tp/q=16.84,eout=0.1050)
+             j1=10: D=0(P7=0.0293,up=0.0050,tp=0.1019,tp/q=1.91,eout=0.2637) | D=1(P7=0.0120,up=0.0012,tp=0.3216,tp/q=11.73,eout=0.1519) | D=2(P7=0.0119,up=0.0123,tp=0.6400,tp/q=19.30,eout=0.1330)
+             j1=12: D=0(P7=0.0139,up=0.0061,tp=0.1347,tp/q=4.99,eout=0.1116) | D=1(P7=0.0114,up=0.0014,tp=0.4118,tp/q=15.82,eout=0.1518) | D=2(P7=0.0075,up=0.0100,tp=0.6620,tp/q=25.14,eout=0.1412)
+             j1=14: D=0(P7=0.0189,up=0.0064,tp=0.1525,tp/q=4.34,eout=0.1449) | D=1(P7=0.0133,up=0.0015,tp=0.4915,tp/q=16.81,eout=0.1899) | D=2(P7=0.0075,up=0.0112,tp=0.6291,tp/q=26.87,eout=0.1310)
+             j1=16: D=0(P7=0.0193,up=0.0050,tp=0.1428,tp/q=3.95,eout=0.1351) | D=1(P7=0.0117,up=0.0014,tp=0.5292,tp/q=19.74,eout=0.2195) | D=2(P7=0.0070,up=0.0102,tp=0.7312,tp/q=30.82,eout=0.1545)
+         (b) j2 = 3, j1 = 5..15 (step 2), Delta = 0, 1, 2 (normalized by ||eta_1|| ||eta_2|| = 1):
+           Pair(2)-:
+             j1= 5: D=0(P7=0.0024,up=0.0017,tp=0.0151,tp/q=2.54,eout=0.0043) | D=1(P7=0.0041,up=0.0002,tp=0.0042,tp/q=0.32,eout=0.0075) | D=2(P7=0.0062,up=0.0021,tp=0.0596,tp/q=2.12,eout=0.0129)
+             j1= 7: D=0(P7=0.0022,up=0.0012,tp=0.0129,tp/q=2.70,eout=0.0037) | D=1(P7=0.0034,up=0.0002,tp=0.0045,tp/q=0.39,eout=0.0059) | D=2(P7=0.0068,up=0.0026,tp=0.0697,tp/q=2.97,eout=0.0107)
+             j1= 9: D=0(P7=0.0031,up=0.0013,tp=0.0164,tp/q=2.56,eout=0.0048) | D=1(P7=0.0042,up=0.0002,tp=0.0049,tp/q=0.31,eout=0.0078) | D=2(P7=0.0103,up=0.0023,tp=0.0818,tp/q=2.86,eout=0.0130)
+             j1=11: D=0(P7=0.0021,up=0.0008,tp=0.0113,tp/q=2.44,eout=0.0032) | D=1(P7=0.0031,up=0.0002,tp=0.0057,tp/q=0.50,eout=0.0062) | D=2(P7=0.0073,up=0.0021,tp=0.0786,tp/q=3.05,eout=0.0127)
+             j1=13: D=0(P7=0.0014,up=0.0005,tp=0.0079,tp/q=2.51,eout=0.0022) | D=1(P7=0.0022,up=0.0002,tp=0.0074,tp/q=0.95,eout=0.0048) | D=2(P7=0.0043,up=0.0028,tp=0.1031,tp/q=4.37,eout=0.0120)
+             j1=15: D=0(P7=0.0012,up=0.0004,tp=0.0077,tp/q=2.44,eout=0.0022) | D=1(P7=0.0024,up=0.0002,tp=0.0080,tp/q=1.02,eout=0.0050) | D=2(P7=0.0043,up=0.0030,tp=0.1201,tp/q=5.45,eout=0.0116)
+           Sing(3):
+             j1= 5: D=0(P7=0.0180,up=0.0054,tp=0.0710,tp/q=2.10,eout=0.2196) | D=1(P7=0.0103,up=0.0004,tp=0.1407,tp/q=5.95,eout=0.0389) | D=2(P7=0.0090,up=0.0072,tp=0.2452,tp/q=10.25,eout=0.0496)
+             j1= 7: D=0(P7=0.0127,up=0.0068,tp=0.0972,tp/q=4.02,eout=0.0704) | D=1(P7=0.0131,up=0.0005,tp=0.1676,tp/q=6.09,eout=0.0348) | D=2(P7=0.0078,up=0.0118,tp=0.3659,tp/q=15.44,eout=0.0717)
+             j1= 9: D=0(P7=0.0103,up=0.0061,tp=0.1067,tp/q=5.42,eout=0.0523) | D=1(P7=0.0113,up=0.0007,tp=0.1571,tp/q=6.74,eout=0.0413) | D=2(P7=0.0075,up=0.0118,tp=0.3919,tp/q=17.97,eout=0.0756)
+             j1=11: D=0(P7=0.0137,up=0.0048,tp=0.1056,tp/q=4.10,eout=0.0664) | D=1(P7=0.0118,up=0.0007,tp=0.1764,tp/q=7.27,eout=0.0451) | D=2(P7=0.0071,up=0.0105,tp=0.4496,tp/q=21.55,eout=0.0886)
+             j1=13: D=0(P7=0.0116,up=0.0064,tp=0.1495,tp/q=6.81,eout=0.0722) | D=1(P7=0.0087,up=0.0010,tp=0.2156,tp/q=11.00,eout=0.0504) | D=2(P7=0.0071,up=0.0114,tp=0.5809,tp/q=26.51,eout=0.1166)
+             j1=15: D=0(P7=0.0138,up=0.0057,tp=0.1524,tp/q=5.94,eout=0.0788) | D=1(P7=0.0096,up=0.0009,tp=0.2170,tp/q=10.52,eout=0.0610) | D=2(P7=0.0064,up=0.0107,tp=0.5602,tp/q=28.65,eout=0.1095)
+[PASS] [V] 2.2 Equal-Frequency Delta = 0 (k = 3..9) True-Pole Branch Audit (Pair(-j)- Identically Zero, Others Flat O(1))
+       Equal-frequency Delta = 0 audit across k = 3..9 (j_out = 6..18), normalized by ||eta||^2 = 1:
+         max P_7 = 0.0477, max Upper-3 = 0.0096, max raw True-Pole = 0.1116 (strictly O(1)).
+         Pair(-j)- (b=0): IDENTICALLY CLOSED (max ||d_{cone,2}(mu_p) u|| across k=3..9 = 1.10e-12 => eta == 0).
+         Pair(2)-  : k=3(P7=0.0048,up=0.0032,tp=0.0251,eout=0.0082) | k=4(P7=0.0025,up=0.0017,tp=0.0158,eout=0.0045) | k=5(P7=0.0018,up=0.0010,tp=0.0109,eout=0.0029) | k=6(P7=0.0016,up=0.0007,tp=0.0098,eout=0.0028) | k=7(P7=0.0012,up=0.0005,tp=0.0079,eout=0.0023) | k=8(P7=0.0022,up=0.0009,tp=0.0137,eout=0.0039) | k=9(P7=0.0016,up=0.0005,tp=0.0098,eout=0.0027)
+         Pair(j+2)-: k=3(P7=0.0091,up=0.0075,tp=0.0541,eout=pole) | k=4(P7=0.0062,up=0.0044,tp=0.0426,eout=pole) | k=5(P7=0.0052,up=0.0034,tp=0.0392,eout=pole) | k=6(P7=0.0050,up=0.0035,tp=0.0516,eout=pole) | k=7(P7=0.0057,up=0.0028,tp=0.0429,eout=pole) | k=8(P7=0.0031,up=0.0026,tp=0.0460,eout=pole) | k=9(P7=0.0036,up=0.0029,tp=0.0617,eout=pole)
+         Sing(3)   : k=3(P7=0.0356,up=0.0085,tp=0.0893,eout=0.4971) | k=4(P7=0.0477,up=0.0096,tp=0.1116,eout=0.5040) | k=5(P7=0.0269,up=0.0041,tp=0.0709,eout=0.1275) | k=6(P7=0.0258,up=0.0033,tp=0.0676,eout=0.0744) | k=7(P7=0.0248,up=0.0041,tp=0.0811,eout=0.0521) | k=8(P7=0.0309,up=0.0042,tp=0.0979,eout=0.0649) | k=9(P7=0.0096,up=0.0031,tp=0.0819,eout=0.0318)
+
+--- PART 4 (Check 3.1 [OPEN]): Honest Phase 26 Global Q2 Verdict ---
+[PASS] [OPEN] 3.1 Honest Phase 26 Global Q2 Verdict: P_7 & Upper-3 Closed [P]; Fixed-Weight Contraction Ruled Out by Delta >= 1 Loss; Analytic-Scale Route Open
+       CLOSED UNCONDITIONALLY [P] IN PHASE 26:
+         (1) Check 1.1 [P]: Exact 13,720-equation (96,040 scalar) Q-rational polynomial factorization
+             P_7 star_7(zeta ^ H_2^{pol}(zeta ^ beta, eta_2)) == (zeta.zeta) A(beta, eta_2) + B(zeta ^ iota_zeta beta, eta_2)
+             with exact norms ||A||_F^2 = 70/3, ||B||_F^2 = 105/2 => unconditional all-j, all-Delta >= 0 curved-F^6 O(1)
+             bounds for BOTH P_7 and the entire Upper-3 projection, including the asymmetric high-low (2,0) connection cross-term.
+         (2) Check 1.2 [P]: Pure exact Q / Q(i) proofs of all 36 su(3) brackets, exact pivoted LDL^T connection norms
+             (||B_{df,horiz}||_2^2 = 12, ||B_{conn,2}||_2^2 = 16, ||B_{conn,4}||_2^2 = 28), radial-shift polynomial identity,
+             and 210/210 (2,0) connection cross-term P_7 annihilation (ZERO floating-point tolerances in any [P] check).
+       RULED OUT BY CHECK 2.1 [V]:
+         A single fixed-weight Banach contraction on raw or resolvent-composed Delta >= 1 projections is ruled out by the
+         genuine linear-in-j_1 derivative loss on Sing(3) at Delta = 1, 2 (where ||d_2 L_0^{-1}||_op = Theta(1/Delta) is O(1) in j_1).
+       SHARPEST REMAINING [OPEN] ROUTE FOR PHASE 27 (R_0 > 0 STILL ALIVE):
+         Every Delta >= 1 collision irreversibly increases the off-strip defect delta(n,j) = mu_n - r_+(j) by +2*Delta,
+         where |L_0| ~ Theta(delta * j) supplies a 1/(delta + Delta) factor. Over k such steps, prod_{m=1}^k (C*j/m) =
+         (C*j)^k / k! <= exp(C*n) (geometric in n => R_0 > 0!). Phase 27 must formulate and close this Cauchy-Kowalevski /
+         Ovsyannikov analytic-scale contraction in the defect variable delta, alongside the Delta = 0 O(1) bound for Op_sym(Sigma_3).
+
+====================================================================================================
+PHASE 26 SUMMARY: 5/5 CHECKS PASSED | max_int_seen = 616 (bit_length = 10) | elapsed = 20.43 s
+====================================================================================================

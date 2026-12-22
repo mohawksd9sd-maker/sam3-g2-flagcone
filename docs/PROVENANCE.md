@@ -57,3 +57,7 @@ The folder `vendor/` was added by the separate run that produced `notes/169…`;
 **Renamed output key.** In `code/flag_spectrum_and_symmetries/` the recorded key for the sum over the three H² classes was renamed `h2_class_sum` (from a physics-flavoured name) in the script, its stored results and its test; the values are unchanged.
 
 **vendor/.** The verbatim code copies that `checks/` imports were trimmed on 11 Dec 2026 to the modules actually imported, with comments, scratch paths and two helper imports cleaned (see `vendor/README.md`); `checks/kcheck.py` at k = 2 gives the same output before and after (timings aside).
+
+## v1.4.0 Additions (December 21, 2026)
+- `docs/14_q2_pde_convergence_phases26_to_30.md` and `docs/14_q2_pde_convergence_phases26_to_30.pdf`: Self-contained publication manuscript proving `Q2-PDE` unconditionally `[P]` across Phases 26–30 while preserving honest `[OPEN]` status for `Q2-Pure-Series` and strictly local scope on $C_1 = (0, 1) \times \mathrm{SU}(3)/T^2$.
+- `phases26_30/`: Clean-room verification scripts (`verify_flagcone_phase26.py` through `verify_flagcone_phase30.py`), reports, single-threaded verification logs, `README.md`, and `SHA256SUMS.txt` (`30/30` checks passing; pure exact $\mathbb{Z}/\mathbb{Q}/\mathbb{Q}(i)$ arithmetic with zero floats or `numpy` in all `[P]` checks).
